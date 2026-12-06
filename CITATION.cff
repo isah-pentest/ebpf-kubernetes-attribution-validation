@@ -4,6 +4,8 @@ title: "Validating eBPF Process Attribution for Kubernetes Forensics: A Ground-T
 type: software
 version: "1.0.0"
 license: MIT
+repository-code: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
+url: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
 authors:
   - family-names: Mohammed
     given-names: Isah
