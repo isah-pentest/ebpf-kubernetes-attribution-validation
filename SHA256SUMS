@@ -1,3 +1,5 @@
+705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da  ./.gitattributes
+32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b  ./.gitignore
 10b1f04629bfb119f1b43adc747b32040e5f3c26e8ba95afb9500eeb6644dd5a  ./.zenodo.json
 74e8d33958ea65151f969d6db1f266f7038867493709cbdd419fc53e4a2dcba9  ./CITATION.cff
 eed13cb4c8d70576e094c43dc75c78afccd41cb3bcaef76ae6f12dcfba132c6e  ./DATASHEET.md
@@ -378,6 +380,7 @@ f26e9030298cdc874f447d7ba2bf740a87e2769c9d91a4c528e6251fcc1a9d5b  ./freeze/plans
 104fbefb6c4f68145fccd9e0b8206ebf34b7efb6e443bb36a23c5ba1ccb84a4c  ./harness/analysis/release_filter.py
 89f0de46e68474552541ef11c9e62de316314f91fb326945149966ace56bdeba  ./harness/contract/field_contract.PROVISIONAL.json
 f6f464adf20be1bcc5a6e71f8771ec0881172f868c184e094078d1259fc1fb75  ./harness/contract/field_contract.v1.0.json
+596d731735d30eefa4d0d7cd3bd6fd3294cc4979c9379dba1fb2889537854643  ./harness/controller/__pycache__/attrib_selftest.cpython-314.pyc
 de8cd33fc3c7bc6b1be8d3a20287b8becff1b66412bcb2980bcab27aa6298e7d  ./harness/controller/attrib_run.py
 2127aba1b7edc374cb628b0391ccc7b8998a89ebb2efd0f357b74c68cde03bb0  ./harness/controller/attrib_selftest.py
 f99c3f8564228325c4bfbaf5eb05696cfe02c145f0f4be33acb018ffbbf7f3a9  ./harness/controller/config.arm.json
@@ -396,6 +399,7 @@ f70b136d91e0dc0ccd2dd55fcb0fbf2263d91b12ba5adc2c9cdbfd7180976c68  ./harness/cont
 f35c8e284f25efd27dd8ffe977791be4c09c11d86f07e74241fda548d03f7dc5  ./harness/controller/session_gate.sh
 b77f669871fd1719bc9f7c776f007de3283fd290670ec28acdd6f2fa7e4dedf6  ./harness/controller/session_steps.py
 12d23d97d6615bc1ded58334a410842f0e1ad25e868ef70c1bc9640813ae4f88  ./harness/ledger/attempt_ledger.py
+99b4c45baf85d686b3af838fbb30728ce784151ce6f52826d2fb802f124ef4b1  ./harness/scorer/__pycache__/attrib_scorer.cpython-314.pyc
 e7f89857880800df51c78092ab4c3f9cc6ffef8a86c6d8263a4a532671ff53c8  ./harness/scorer/attrib_scorer.py
 65f9e2e7d5bed4b231eaa7b412110365bc798340b73c213831036d3e7e92d238  ./harness/tests/data/smoke_laptop_records.jsonl
 b875efc3cd9aa64f258079cf9692aa1051f898fc37a9a91b7e01a7d6993165e9  ./harness/tests/fakes/fake_docker.py
@@ -411,6 +415,6 @@ ac5be584ecfc5b72ddf52fdd27d096c88de8cd084e28d961ecf2fb27ad4ae7bf  ./harness/test
 769175b0824e3fb802578853a081fb96c5c2172856831d96c03f65ef9f9abeae  ./harness/tests/test_selftest.py
 30f6f0b950a0b7b6c67d3b38854e35c898a70f77fb95c4cc790d8132ee1bc1f6  ./harness/tests/test_truth.py
 23e24ff3a555e138b881cacf58f43feddf0fce36f70c43cdc112281b1e50a66a  ./ledger/attempt_ledger.jsonl
-277b87d4ab53ba608daa1b863c6516251e656bd977461106b63268614d7ab1e9  ./reproduce.sh
+5386670de293c95c5e4070213e0acfc41f55b31fa85ba84d3445b63dc68ed3b1  ./reproduce.sh
 bd36a9d2a060879c802346ef19a9717544a03427cbe0c317c58ae7758f930125  ./tools/compare_datasets.py
 43f37914f3f1f06de4dd17efe6a99444de9cfd47240f6efa4ba4bef3e382b6e0  ./tools/stage_e_close.py

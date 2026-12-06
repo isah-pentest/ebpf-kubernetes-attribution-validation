@@ -11,7 +11,7 @@ set -euo pipefail
 trap 'echo "[FAILED] step above did not reproduce (line $LINENO)"' ERR
 cd "$(dirname "$0")"
 PY=${PYTHON:-python3}
-W=$(mktemp -d); trap 'rm -rf "$W"' EXIT
+W=$(mktemp -d); trap 'chmod -R u+w "$W" 2>/dev/null; rm -rf "$W"' EXIT
 sha256sum -c --quiet SHA256SUMS
 echo "[ok] 1 file hashes ($(wc -l < SHA256SUMS) files)"
 (cd freeze && sha256sum -c --quiet --ignore-missing FREEZE.sha256)
