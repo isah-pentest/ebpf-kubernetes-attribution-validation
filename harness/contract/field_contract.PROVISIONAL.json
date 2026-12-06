@@ -1,0 +1,36 @@
+{
+  "_status": "PROVISIONAL (v0.2). Paths confirmed on Tetragon 1.8.0 records from the laptop smoke test (3 Dec 2026); meaning still to be confirmed from the pinned version's API definition in Q4. The scorer reads paths only from this file.",
+  "contract_version": "0.2-provisional",
+  "sensor": "tetragon",
+  "sensor_version": "1.8.0 (chart sha256 38a10bca...8111)",
+  "contracted_record_key": "process_exec",
+  "lifecycle_record_keys": [
+    "process_exit"
+  ],
+  "nonce_field": "process.arguments",
+  "binary_field": "process.binary",
+  "witness_binary": "/witness",
+  "pod_object": "process.pod",
+  "identity_fields": {
+    "namespace": "process.pod.namespace",
+    "pod_name": "process.pod.name",
+    "pod_uid": "process.pod.uid",
+    "container_id": "process.pod.container.id",
+    "container_name": "process.pod.container.name"
+  },
+  "container_id_normalisation": {
+    "strip_runtime_prefix": true,
+    "lowercase": true,
+    "min_prefix_match_length": null
+  },
+  "pid_fields": {
+    "process.pid": "expected value supplied by the PID oracle for the sensor's vantage (Q6)",
+    "process.pod.container.pid": "expected value: PID inside the container's PID namespace (witness record)"
+  },
+  "observed_extra_fields": {
+    "process.docker": "container ID shortened to 31 hex characters (not used)",
+    "process.ns": "namespace inode numbers (enableProcessNs); used for diagnostics",
+    "process.pod.container.image.id": "image config digest",
+    "process.exec_id / parent_exec_id": "Tetragon process identifiers"
+  }
+}

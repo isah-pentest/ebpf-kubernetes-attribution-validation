@@ -1,0 +1,150 @@
+{
+ "attempt_id": "E2-S3-PID1-W",
+ "events": [
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "31cfc03b86abee219afbd5c819e45190",
+   "oracle": false,
+   "seq": 1
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "23a17dfff2c233c61063684b32a658d3",
+   "oracle": false,
+   "seq": 2
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "ca01c816a7894433c130da909aecf9fc",
+   "oracle": false,
+   "seq": 3
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "0581c7b02b4d08ba811c7ed99b6a6eb4",
+   "oracle": false,
+   "seq": 4
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "a66d829197f15d8a68214591020ea98f",
+   "oracle": false,
+   "seq": 5
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "018745babad8efc0dfb0556cd784c42f",
+   "oracle": false,
+   "seq": 6
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "e4849f9586d0594b953325c18eb70c8e",
+   "oracle": false,
+   "seq": 7
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "813a28f6a76ff1a583f42595a3775d2d",
+   "oracle": false,
+   "seq": 8
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "4dbe4f24be0b75687c365146e6226330",
+   "oracle": false,
+   "seq": 9
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "031c20ee9cbef739b63e8103eae4d79e",
+   "oracle": false,
+   "seq": 10
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "8d9343672bebdb06e4cf722bb8322600",
+   "oracle": false,
+   "seq": 11
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "afa5a35289475ee2f178022638f69f75",
+   "oracle": false,
+   "seq": 12
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "0fbbf63ab3a22f4b0fbb6c27460d2922",
+   "oracle": false,
+   "seq": 13
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "7b4e91cdc1f1b4b1ad893116ba4f6b77",
+   "oracle": false,
+   "seq": 14
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "408a100fcb3663d2f883bed5bb49afdf",
+   "oracle": false,
+   "seq": 15
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "dc23640e605892a4d3eb0ff2598e226e",
+   "oracle": false,
+   "seq": 16
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "fb69ef43572d83aeb11c8af06c44e5a8",
+   "oracle": false,
+   "seq": 17
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "f2f905dc2157ffe939038ed3fbb940a1",
+   "oracle": false,
+   "seq": 18
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "a8af5c674a03d12babbc0c8650343d89",
+   "oracle": false,
+   "seq": 19
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "66f5be24bc77c16e6b1b080db27ad9b2",
+   "oracle": false,
+   "seq": 20
+  }
+ ],
+ "generator": "numpy 2.3.5 default_rng(PCG64) SeedSequence([seed, sha256(attempt_id)[:8]])",
+ "kind": "warmup",
+ "n_events": 20,
+ "n_oracle": 0,
+ "seed": 3005356039173886631
+}

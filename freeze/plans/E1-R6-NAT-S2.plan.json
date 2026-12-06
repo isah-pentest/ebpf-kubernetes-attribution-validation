@@ -1,0 +1,850 @@
+{
+ "attempt_id": "E1-R6-NAT-S2",
+ "events": [
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "e48bbe0629027531ca3481242203f83d",
+   "oracle": false,
+   "seq": 1
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "d54ef77f06f40e46fa11c18001665ce5",
+   "oracle": false,
+   "seq": 2
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "41200b078a6cab2e70400f47d2d5d9ae",
+   "oracle": false,
+   "seq": 3
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "dded5bc154cd8fbbaf4e95c9bb475d86",
+   "oracle": false,
+   "seq": 4
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "a949ba7c6fa47971724129a50f5e245b",
+   "oracle": false,
+   "seq": 5
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "8f0d0850fc9994defac5f5e01d91c76d",
+   "oracle": true,
+   "seq": 6
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "217e24cbfa5f341928c3d6abcc50a419",
+   "oracle": false,
+   "seq": 7
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "0dc97eaaff0bc021c581cac01d31ff35",
+   "oracle": false,
+   "seq": 8
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "1f0c07edbf090ac38a2185ad2d380c2d",
+   "oracle": false,
+   "seq": 9
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "d3d5f31eaf29c8104409546a377be910",
+   "oracle": false,
+   "seq": 10
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "3ba9ba4e3f4ae6a4c57c42dff62f77ab",
+   "oracle": false,
+   "seq": 11
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "470abc8dc5e9c7a0fea1d60e74729e1d",
+   "oracle": false,
+   "seq": 12
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "d9331b76458d5ebfd02ba1e773c23f4f",
+   "oracle": true,
+   "seq": 13
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "be661c472a08a1f60fefa37e5765bff8",
+   "oracle": false,
+   "seq": 14
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "6e5c41563d9f72bce642a46ea3386c90",
+   "oracle": true,
+   "seq": 15
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "042990162eb5169498b354c6bf25b33b",
+   "oracle": false,
+   "seq": 16
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "0f12883f2db8d0c4920098ed0883e058",
+   "oracle": false,
+   "seq": 17
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "620ebec9515c6e07ca11724ba55bd407",
+   "oracle": false,
+   "seq": 18
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "98b14415900c5c1cb110c239968a1a34",
+   "oracle": false,
+   "seq": 19
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "03b96208a12e7e392c49937851da6894",
+   "oracle": false,
+   "seq": 20
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "bae1dd2cc0519b32ac60ddecc55689b2",
+   "oracle": false,
+   "seq": 21
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "a14087b166b07e46aa907206c89976d6",
+   "oracle": false,
+   "seq": 22
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "1f372ea683ccc359d86e6661e2b71c72",
+   "oracle": false,
+   "seq": 23
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "6416438b66e814191369885fceeef502",
+   "oracle": false,
+   "seq": 24
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "1a0137aeff370f5a0ed3da6afb55a74a",
+   "oracle": false,
+   "seq": 25
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "fa689388340a864a989b32aaaf4f8eba",
+   "oracle": true,
+   "seq": 26
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "03564dc1f9ec72ce8dd8992fa910a5f3",
+   "oracle": false,
+   "seq": 27
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "206d694354cb742d3b6858e4d6e46bc8",
+   "oracle": false,
+   "seq": 28
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "94cf3c8a2cd7a22c50fb409cfeaea6f7",
+   "oracle": false,
+   "seq": 29
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "d16276a58cdefbdc1b1c0a32bf6a8ca9",
+   "oracle": false,
+   "seq": 30
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "72e117435cc97026420f0ecd342e1503",
+   "oracle": false,
+   "seq": 31
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "6437ac242c8917141899ff7239e7eed7",
+   "oracle": false,
+   "seq": 32
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "09e2c5854e3a2f72124083da260ff643",
+   "oracle": false,
+   "seq": 33
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "7ff848a98a42ba37dc6b382e8d27cd59",
+   "oracle": true,
+   "seq": 34
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "cdd0802541a0198cf9d584e66c2d380e",
+   "oracle": false,
+   "seq": 35
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "743b7e18e32db2f69c2f81716decf37c",
+   "oracle": false,
+   "seq": 36
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "a7d67a2d27fbd37d3aac04379065ad2e",
+   "oracle": false,
+   "seq": 37
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "d53c74c4e58351c057ca6d390076f11b",
+   "oracle": false,
+   "seq": 38
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "b04e37f35b8ccdce3fd342a3492778b2",
+   "oracle": false,
+   "seq": 39
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "b5601c20784edb7d08779e6cf65bd04d",
+   "oracle": true,
+   "seq": 40
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "c00aafa436e3879249afdc146f9e54bb",
+   "oracle": false,
+   "seq": 41
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "6b0df98a0f92d294e7b23bca878d8d27",
+   "oracle": true,
+   "seq": 42
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "78f9f13e9fdf9d33515ae16ccfc00faf",
+   "oracle": true,
+   "seq": 43
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "903cba2d2e1b78103cbdc628a583252c",
+   "oracle": false,
+   "seq": 44
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "0736ff7ce1db12ddab57866478fc47e7",
+   "oracle": false,
+   "seq": 45
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "3b35998c4746b415e0f6135f8af003ab",
+   "oracle": false,
+   "seq": 46
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "c5aa2a0c25f610154654f6225dcb93d6",
+   "oracle": false,
+   "seq": 47
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "c914e32ed81641a2426071e0a420af96",
+   "oracle": false,
+   "seq": 48
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "64fb0d2cb9f72039c431ec214cd5fc8b",
+   "oracle": false,
+   "seq": 49
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "9094620e09fd53decb3a59209d94c49d",
+   "oracle": false,
+   "seq": 50
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "27d365632705afcf0d15f3ef9c1f5c75",
+   "oracle": true,
+   "seq": 51
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "3e74364fc26b975e21b564174a2847e7",
+   "oracle": false,
+   "seq": 52
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "58dcc5c59df9e5e30e140963cc9a15a1",
+   "oracle": false,
+   "seq": 53
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "3aa58cb060fc6733577e6fd7385e4003",
+   "oracle": false,
+   "seq": 54
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "c455a2839d1938ff92e540c36c92cc11",
+   "oracle": false,
+   "seq": 55
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "5f3bd8ea9abad2ae0e864f4fb0f5232e",
+   "oracle": false,
+   "seq": 56
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "c30fc43adec396eee4e18a59a6edbb78",
+   "oracle": false,
+   "seq": 57
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "40bf567765da7a8d502a1c692f4781a8",
+   "oracle": false,
+   "seq": 58
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "b6fc522af0ba5f13e0f66190158e7faf",
+   "oracle": false,
+   "seq": 59
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "224cb8e13622d716f026b75e8bfa748c",
+   "oracle": false,
+   "seq": 60
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "a00f754c2c9bd33351fff98ce3013ad4",
+   "oracle": false,
+   "seq": 61
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "bd004d7ccd53d45f84a49dd71b43449c",
+   "oracle": false,
+   "seq": 62
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "d44ecd3e9aa69cf46814341220031f93",
+   "oracle": false,
+   "seq": 63
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "3fe1510dbd91ca338ed3914ea4844d59",
+   "oracle": false,
+   "seq": 64
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "bc5d8d70248ca57892948fa0caf9a8a7",
+   "oracle": false,
+   "seq": 65
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "c85adb98db5eb58262ac1d869e4826bf",
+   "oracle": false,
+   "seq": 66
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "5617eff1619c182d45c8fe1308fef3e3",
+   "oracle": false,
+   "seq": 67
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "94b5c25917066fafa3eee9a14c93ea0d",
+   "oracle": false,
+   "seq": 68
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "e0d3296b3a66dda08ade40c342913064",
+   "oracle": false,
+   "seq": 69
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "4f39aee7c5ba5416f2b2fbc463d97239",
+   "oracle": false,
+   "seq": 70
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "88250ad6065ca0af73119e33dde3a4d0",
+   "oracle": false,
+   "seq": 71
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "885c3859809a988606b88e9b0abc9e71",
+   "oracle": false,
+   "seq": 72
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "aae741d35fa0d68fdd2cadc90b66e20c",
+   "oracle": false,
+   "seq": 73
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "75e5ea05fe4ca028a7c78c53325b2b9e",
+   "oracle": false,
+   "seq": 74
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "2317e242b46e28ff4d8cc38bf60645b0",
+   "oracle": false,
+   "seq": 75
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "f22c797141d40c14a1034f4ad5d6bace",
+   "oracle": false,
+   "seq": 76
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "bd2978c632c1d5465226403b54a4b115",
+   "oracle": false,
+   "seq": 77
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "922b830d4ffbd7ec968789f338933686",
+   "oracle": false,
+   "seq": 78
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "8208d7272d588f56b998d9a47471bdd3",
+   "oracle": false,
+   "seq": 79
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "649822fdf2aeaca99c9095b361d3d15f",
+   "oracle": false,
+   "seq": 80
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "dca5fb59c4d63011f58e60a06c21fce7",
+   "oracle": false,
+   "seq": 81
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "fb7d05bb8ab1c1c5423ba0d1c4ca989b",
+   "oracle": false,
+   "seq": 82
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "ead054fd0328c4553f9f90f0d419c67a",
+   "oracle": false,
+   "seq": 83
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "02290a4d5c2eec8db870ab0cf859490a",
+   "oracle": false,
+   "seq": 84
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "44caf5bd70cab7cbecb61bc95b6981a5",
+   "oracle": false,
+   "seq": 85
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "37dc862df6bebf0ef07e8ed6d0b67955",
+   "oracle": false,
+   "seq": 86
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "462ccebf9a5e8a9edb347a50911f21fa",
+   "oracle": false,
+   "seq": 87
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "0b8cd4fe2a3753e38461df0c97214b63",
+   "oracle": false,
+   "seq": 88
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "fa318b33bb77d48e8c3d689e32a40e81",
+   "oracle": false,
+   "seq": 89
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "6b0c84a142b926d280b5c8bc41f7f767",
+   "oracle": false,
+   "seq": 90
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "4971cc50faca099b546104cb81ef1207",
+   "oracle": false,
+   "seq": 91
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "90ff9610efc4dc0eb652ae9c0cbaf1be",
+   "oracle": false,
+   "seq": 92
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "26de9092c4bca926bfe542acf9ea72a2",
+   "oracle": false,
+   "seq": 93
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "3df160a31d735d7c03b3463729614aa8",
+   "oracle": false,
+   "seq": 94
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "76b21ecc7d309b9ee4daa922c9cdfc2f",
+   "oracle": false,
+   "seq": 95
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "d9459da65cb772230880eaf73d8e9be2",
+   "oracle": false,
+   "seq": 96
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "a96a2c7b3ffa1e97616a6f32516c3afb",
+   "oracle": false,
+   "seq": 97
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "a55c9b52a93599c4c6526f87d3b586a9",
+   "oracle": false,
+   "seq": 98
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "dcc8906621c4a64fbd92a7f350051c7a",
+   "oracle": false,
+   "seq": 99
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "1778dac4b5b36e892f22c7429cc33c6f",
+   "oracle": false,
+   "seq": 100
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "bdd8a4ebce3b4f7da314242c82c73a05",
+   "oracle": false,
+   "seq": 101
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "e7d398a36d163365530a9daa46d6bac0",
+   "oracle": false,
+   "seq": 102
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "f2754eff33c758c1db0ff01f9453bf0d",
+   "oracle": false,
+   "seq": 103
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "ec7238785550bd665b9b494d76f15d85",
+   "oracle": false,
+   "seq": 104
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "b2956221edfdc06d404b0eb7900529cc",
+   "oracle": false,
+   "seq": 105
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "12e5c680043316cd6b2ca8b716467824",
+   "oracle": false,
+   "seq": 106
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-b",
+   "nonce": "04c54b25d5f134859b76d1d3cd6dc230",
+   "oracle": false,
+   "seq": 107
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "afb5f3e5c0a370ef8fa91568ffde6c9b",
+   "oracle": false,
+   "seq": 108
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "d4827c9e854a191617744454b6ef4c7a",
+   "oracle": false,
+   "seq": 109
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "d51c4a9517cbc8e38d924c66aa87d796",
+   "oracle": false,
+   "seq": 110
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "477af4e9cc783ec77129324732ebb687",
+   "oracle": false,
+   "seq": 111
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "9b67e2ff1a763b7de3f7d4cac7d8269c",
+   "oracle": false,
+   "seq": 112
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "81a11a75a859898546731b68bcc95379",
+   "oracle": false,
+   "seq": 113
+  },
+  {
+   "event_type": "api_exec",
+   "location": "T-a",
+   "nonce": "4db04e2ae5ed7be7980820937cfc62b8",
+   "oracle": false,
+   "seq": 114
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-a",
+   "nonce": "33b4df646886a73a778f5bf21eff6f73",
+   "oracle": false,
+   "seq": 115
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "70064d92623f08a237617d3814f1d80a",
+   "oracle": false,
+   "seq": 116
+  },
+  {
+   "event_type": "api_exec",
+   "location": "D",
+   "nonce": "adcbcc6189c6fe0b4eb11253dd71c54d",
+   "oracle": false,
+   "seq": 117
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "41acdd8338435dd95b06a077adeb7fe4",
+   "oracle": false,
+   "seq": 118
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "T-b",
+   "nonce": "ee92f34f9da243692975870a5a057d72",
+   "oracle": false,
+   "seq": 119
+  },
+  {
+   "event_type": "in_pod_child",
+   "location": "D",
+   "nonce": "9ab9e31872edf059a04d25f21260f5f6",
+   "oracle": true,
+   "seq": 120
+  }
+ ],
+ "generator": "numpy 2.3.5 default_rng(PCG64) SeedSequence([seed, sha256(attempt_id)[:8]])",
+ "kind": "scored",
+ "n_events": 120,
+ "n_oracle": 10,
+ "seed": 3005356039173886631
+}

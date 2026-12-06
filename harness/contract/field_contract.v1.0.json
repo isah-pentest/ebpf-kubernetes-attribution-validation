@@ -1,0 +1,55 @@
+{
+  "_status": "Q4 FINAL CANDIDATE (v1.0), 3 Dec 2026. Field meanings taken from the Tetragon v1.8.0 API definition (pkg.go.dev github.com/cilium/tetragon/api v1.8.0, package v1) and checked against Tetragon 1.8.0 records in all three arms (QUAL-HV-0001, QUAL-WSL-0001, QUAL-NAT-0001). Frozen with the qualification report; the scorer reads paths only from this file.",
+  "contract_version": "1.0",
+  "sensor": "tetragon",
+  "sensor_version": "1.8.0 (chart sha256 38a10bca...8111; images tetragon 5ed9088a.../operator af2b6f0a...)",
+  "contracted_record_key": "process_exec",
+  "lifecycle_record_keys": [
+    "process_exit"
+  ],
+  "nonce_field": "process.arguments",
+  "binary_field": "process.binary",
+  "witness_binary": "/witness",
+  "pod_object": "process.pod",
+  "identity_fields": {
+    "namespace": "process.pod.namespace",
+    "pod_name": "process.pod.name",
+    "pod_uid": "process.pod.uid",
+    "container_id": "process.pod.container.id",
+    "container_name": "process.pod.container.name"
+  },
+  "container_id_normalisation": {
+    "strip_runtime_prefix": true,
+    "lowercase": true,
+    "min_prefix_match_length": null
+  },
+  "pid_fields": {
+    "process.pid": "Expected value: NSpid[0] read by the PID oracle, evaluable only when the oracle's vantage PID namespace is the kernel's initial namespace pid:[4026531836] (frx-native, frx-hv). Otherwise the event carries process_pid_evaluable=false (WSL2, where Tetragon's host namespace is not visible to the controller). Empirical check: 12/12 matches in frx-hv and frx-native.",
+    "process.pod.container.pid": "Expected value: PID inside the container's PID namespace from the witness record (= innermost NSpid level). Evaluable in all arms."
+  },
+  "observed_extra_fields": {
+    "process.docker": "container ID prefix; observed 31 hex characters in 1.8.0 records although the API comment says 15 (not used by the scorer)",
+    "process.ns": "namespace inode numbers (enableProcessNs); used for diagnostics",
+    "process.pod.container.image.id": "image config digest",
+    "process.exec_id / parent_exec_id": "Tetragon process identifiers"
+  },
+  "api_definitions": {
+    "process.pid": "Process identifier from host PID namespace.",
+    "process.binary": "Absolute path of the executed binary.",
+    "process.arguments": "Arguments passed to the binary at execution.",
+    "process.pod": "Information about the the Kubernetes Pod where the event originated.",
+    "process.pod.namespace": "Kubernetes namespace of the Pod.",
+    "process.pod.name": "Name of the Pod.",
+    "process.pod.uid": "UID of the Pod.",
+    "process.pod.container": "Container of the Pod from which the process that triggered the event originates.",
+    "process.pod.container.id": "Identifier of the container.",
+    "process.pod.container.name": "Name of the container.",
+    "process.pod.container.pid": "Process identifier in the container namespace.",
+    "process.docker": "The 15 first digits of the container ID."
+  },
+  "empirical_notes": [
+    "Tetragon labels the WSL2 distro's PID namespace is_host:true (laptop smoke records).",
+    "Tetragon records the controller's own nonce-carrying commands (kubectl, curl, grep); only process_exec records whose process.binary equals witness_binary are observations.",
+    "Export to /var/log/tetragon/tetragon.log is delayed by more than 5 s; the collection window is set from Q8."
+  ]
+}

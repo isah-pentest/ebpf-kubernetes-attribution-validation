@@ -1,0 +1,5 @@
+87f24c6c074e216424f2046b99e639e6c271ad1e14c311c4665eef36d501122d  images/attrib-images.tar
+a829ee27263f8962d332c0d1691ebd388ea9bbc5f6140468e220e8309df2f685  images/kindest-node-v1.37.0.tar
+01721bd151d72b280de7b769a10b90a5a0f421936dbfcba2e6a0ce1d068d5f18  cluster/kind-attrib.yaml
+06666cfa04e728e7ffafb7ebaaff159c5b2cac48fe7291e6a52f4587dee6c7c9  cluster/attrib-workload.yaml
+23cc72d122b0903a898fd30cff0104c7df7ce6d4f2f9d0dee92d8febb868a21e  tetragon/tetragon-1.8.0-attrib-rendered.yaml

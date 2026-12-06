@@ -1,0 +1,5 @@
+Fault,Arm,Blocks,"Verdicts / rates [exact 95% CI, %]",Blocks with U/M/L in scored runs
+E1 no-fault,frx-native,6,PASS 6,0
+E1 no-fault,frx-hv,6,PASS 6,0
+E1 no-fault,WSL2,6,PASS 6,0
+E1 no-fault,all arms,18,"false assurance 0/0 (no block with scored errors: not estimable); false alarm 0/18 [0.00, 18.53]",0

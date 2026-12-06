@@ -1,0 +1,9 @@
+{
+ "detected_as_M": 216,
+ "exact": true,
+ "fault": "swap",
+ "injected": 216,
+ "non_injected_not_C": 0,
+ "pool": 4320,
+ "q": 0.05
+}

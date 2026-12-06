@@ -1,0 +1,17 @@
+{
+ "analytic": 0.777707800159253,
+ "ci95": [
+  0.7540590951943786,
+  0.8062750780167758
+ ],
+ "detection_rate": 0.781,
+ "draws": 1000,
+ "draws_with_injection": 781,
+ "fail": 781,
+ "fault": "loss",
+ "generator": "numpy 2.5.5 default_rng(PCG64)",
+ "k": 300,
+ "pool": 4320,
+ "q": 0.005,
+ "seed": 3005356039173886631
+}

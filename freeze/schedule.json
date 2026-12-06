@@ -1,0 +1,814 @@
+{
+ "e1_e3_sessions": [
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R1-WSL",
+     "experiment": "E1",
+     "round": 1,
+     "runs": [
+      "E1-R1-WSL-W",
+      "E1-R1-WSL-S1",
+      "E1-R1-WSL-S2",
+      "E1-R1-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R1-WSL"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R1-NAT",
+     "experiment": "E1",
+     "round": 1,
+     "runs": [
+      "E1-R1-NAT-W",
+      "E1-R1-NAT-S1",
+      "E1-R1-NAT-S2",
+      "E1-R1-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R1-NAT"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R1-HV",
+     "experiment": "E1",
+     "round": 1,
+     "runs": [
+      "E1-R1-HV-W",
+      "E1-R1-HV-S1",
+      "E1-R1-HV-S2",
+      "E1-R1-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R1-HV"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R2-NAT",
+     "experiment": "E1",
+     "round": 2,
+     "runs": [
+      "E1-R2-NAT-W",
+      "E1-R2-NAT-S1",
+      "E1-R2-NAT-S2",
+      "E1-R2-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R2-NAT"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R2-HV",
+     "experiment": "E1",
+     "round": 2,
+     "runs": [
+      "E1-R2-HV-W",
+      "E1-R2-HV-S1",
+      "E1-R2-HV-S2",
+      "E1-R2-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R2-HV"
+  },
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R2-WSL",
+     "experiment": "E1",
+     "round": 2,
+     "runs": [
+      "E1-R2-WSL-W",
+      "E1-R2-WSL-S1",
+      "E1-R2-WSL-S2",
+      "E1-R2-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R2-WSL"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R3-NAT",
+     "experiment": "E1",
+     "round": 3,
+     "runs": [
+      "E1-R3-NAT-W",
+      "E1-R3-NAT-S1",
+      "E1-R3-NAT-S2",
+      "E1-R3-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R3-NAT"
+  },
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R3-WSL",
+     "experiment": "E1",
+     "round": 3,
+     "runs": [
+      "E1-R3-WSL-W",
+      "E1-R3-WSL-S1",
+      "E1-R3-WSL-S2",
+      "E1-R3-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R3-WSL"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R3-HV",
+     "experiment": "E1",
+     "round": 3,
+     "runs": [
+      "E1-R3-HV-W",
+      "E1-R3-HV-S1",
+      "E1-R3-HV-S2",
+      "E1-R3-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R3-HV"
+  },
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R4-WSL",
+     "experiment": "E1",
+     "round": 4,
+     "runs": [
+      "E1-R4-WSL-W",
+      "E1-R4-WSL-S1",
+      "E1-R4-WSL-S2",
+      "E1-R4-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R4-WSL"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R4-HV",
+     "experiment": "E1",
+     "round": 4,
+     "runs": [
+      "E1-R4-HV-W",
+      "E1-R4-HV-S1",
+      "E1-R4-HV-S2",
+      "E1-R4-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R4-HV"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R4-NAT",
+     "experiment": "E1",
+     "round": 4,
+     "runs": [
+      "E1-R4-NAT-W",
+      "E1-R4-NAT-S1",
+      "E1-R4-NAT-S2",
+      "E1-R4-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R4-NAT"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R5-HV",
+     "experiment": "E1",
+     "round": 5,
+     "runs": [
+      "E1-R5-HV-W",
+      "E1-R5-HV-S1",
+      "E1-R5-HV-S2",
+      "E1-R5-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R5-HV"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R5-NAT",
+     "experiment": "E1",
+     "round": 5,
+     "runs": [
+      "E1-R5-NAT-W",
+      "E1-R5-NAT-S1",
+      "E1-R5-NAT-S2",
+      "E1-R5-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R5-NAT"
+  },
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R5-WSL",
+     "experiment": "E1",
+     "round": 5,
+     "runs": [
+      "E1-R5-WSL-W",
+      "E1-R5-WSL-S1",
+      "E1-R5-WSL-S2",
+      "E1-R5-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    }
+   ],
+   "session": "E1-R5-WSL"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E1-R6-HV",
+     "experiment": "E1",
+     "round": 6,
+     "runs": [
+      "E1-R6-HV-W",
+      "E1-R6-HV-S1",
+      "E1-R6-HV-S2",
+      "E1-R6-HV-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E3-LF-HV",
+     "experiment": "E3",
+     "round": 6,
+     "runs": [
+      "E3-LF-HV-W",
+      "E3-LF-HV-ST0",
+      "E3-LF-HV-STM",
+      "E3-LF-HV-STO"
+     ],
+     "steps": [
+      "run W",
+      "selftest ST0",
+      "fault meta-off",
+      "selftest STM",
+      "fault sensor-off",
+      "selftest STO"
+     ]
+    }
+   ],
+   "session": "E1-R6-HV"
+  },
+  {
+   "arm": "WSL",
+   "blocks": [
+    {
+     "arm": "WSL",
+     "block": "E1-R6-WSL",
+     "experiment": "E1",
+     "round": 6,
+     "runs": [
+      "E1-R6-WSL-W",
+      "E1-R6-WSL-S1",
+      "E1-R6-WSL-S2",
+      "E1-R6-WSL-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    },
+    {
+     "arm": "WSL",
+     "block": "E3-LF-WSL",
+     "experiment": "E3",
+     "round": 6,
+     "runs": [
+      "E3-LF-WSL-W",
+      "E3-LF-WSL-ST0",
+      "E3-LF-WSL-STM",
+      "E3-LF-WSL-STO"
+     ],
+     "steps": [
+      "run W",
+      "selftest ST0",
+      "fault meta-off",
+      "selftest STM",
+      "fault sensor-off",
+      "selftest STO"
+     ]
+    }
+   ],
+   "session": "E1-R6-WSL"
+  },
+  {
+   "arm": "NAT",
+   "blocks": [
+    {
+     "arm": "NAT",
+     "block": "E1-R6-NAT",
+     "experiment": "E1",
+     "round": 6,
+     "runs": [
+      "E1-R6-NAT-W",
+      "E1-R6-NAT-S1",
+      "E1-R6-NAT-S2",
+      "E1-R6-NAT-ST"
+     ],
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2",
+      "selftest ST"
+     ]
+    },
+    {
+     "arm": "NAT",
+     "block": "E3-LF-NAT",
+     "experiment": "E3",
+     "round": 6,
+     "runs": [
+      "E3-LF-NAT-W",
+      "E3-LF-NAT-ST0",
+      "E3-LF-NAT-STM",
+      "E3-LF-NAT-STO"
+     ],
+     "steps": [
+      "run W",
+      "selftest ST0",
+      "fault meta-off",
+      "selftest STM",
+      "fault sensor-off",
+      "selftest STO"
+     ]
+    }
+   ],
+   "session": "E1-R6-NAT"
+  }
+ ],
+ "e1_rounds": [
+  {
+   "order": [
+    "WSL",
+    "NAT",
+    "HV"
+   ],
+   "round": 1
+  },
+  {
+   "order": [
+    "NAT",
+    "HV",
+    "WSL"
+   ],
+   "round": 2
+  },
+  {
+   "order": [
+    "NAT",
+    "WSL",
+    "HV"
+   ],
+   "round": 3
+  },
+  {
+   "order": [
+    "WSL",
+    "HV",
+    "NAT"
+   ],
+   "round": 4
+  },
+  {
+   "order": [
+    "HV",
+    "NAT",
+    "WSL"
+   ],
+   "round": 5
+  },
+  {
+   "order": [
+    "HV",
+    "WSL",
+    "NAT"
+   ],
+   "round": 6
+  }
+ ],
+ "e2_sessions": [
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S1-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S1-SHAM-W",
+      "E2-S1-SHAM-S1",
+      "E2-S1-SHAM-S2"
+     ],
+     "session": 1,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S1-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S1-PID1-W",
+      "E2-S1-PID1-S1",
+      "E2-S1-PID1-S2"
+     ],
+     "session": 1,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "SHAM",
+    "PID1"
+   ],
+   "session": "E2-S1"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S2-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S2-PID1-W",
+      "E2-S2-PID1-S1",
+      "E2-S2-PID1-S2"
+     ],
+     "session": 2,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S2-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S2-SHAM-W",
+      "E2-S2-SHAM-S1",
+      "E2-S2-SHAM-S2"
+     ],
+     "session": 2,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "PID1",
+    "SHAM"
+   ],
+   "session": "E2-S2"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S3-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S3-SHAM-W",
+      "E2-S3-SHAM-S1",
+      "E2-S3-SHAM-S2"
+     ],
+     "session": 3,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S3-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S3-PID1-W",
+      "E2-S3-PID1-S1",
+      "E2-S3-PID1-S2"
+     ],
+     "session": 3,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "SHAM",
+    "PID1"
+   ],
+   "session": "E2-S3"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S4-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S4-SHAM-W",
+      "E2-S4-SHAM-S1",
+      "E2-S4-SHAM-S2"
+     ],
+     "session": 4,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S4-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S4-PID1-W",
+      "E2-S4-PID1-S1",
+      "E2-S4-PID1-S2"
+     ],
+     "session": 4,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "SHAM",
+    "PID1"
+   ],
+   "session": "E2-S4"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S5-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S5-PID1-W",
+      "E2-S5-PID1-S1",
+      "E2-S5-PID1-S2"
+     ],
+     "session": 5,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S5-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S5-SHAM-W",
+      "E2-S5-SHAM-S1",
+      "E2-S5-SHAM-S2"
+     ],
+     "session": 5,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "PID1",
+    "SHAM"
+   ],
+   "session": "E2-S5"
+  },
+  {
+   "arm": "HV",
+   "blocks": [
+    {
+     "arm": "HV",
+     "block": "E2-S6-PID1",
+     "condition": "PID1",
+     "experiment": "E2",
+     "runs": [
+      "E2-S6-PID1-W",
+      "E2-S6-PID1-S1",
+      "E2-S6-PID1-S2"
+     ],
+     "session": 6,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    },
+    {
+     "arm": "HV",
+     "block": "E2-S6-SHAM",
+     "condition": "SHAM",
+     "experiment": "E2",
+     "runs": [
+      "E2-S6-SHAM-W",
+      "E2-S6-SHAM-S1",
+      "E2-S6-SHAM-S2"
+     ],
+     "session": 6,
+     "steps": [
+      "run W",
+      "run S1",
+      "run S2"
+     ]
+    }
+   ],
+   "order": [
+    "PID1",
+    "SHAM"
+   ],
+   "session": "E2-S6"
+  }
+ ],
+ "generator": "numpy 2.3.5; plan_gen with the master seed; tags: E1-round-order, E2-condition-order, coded-labels",
+ "master_seed_sha256": "a3231056d1b7fdf9a8411581f6028395e5f73ae835e1fb877f2d76c92652833e"
+}

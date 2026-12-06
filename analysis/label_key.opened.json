@@ -1,0 +1,11 @@
+{
+ "arms": {
+  "HV": "A",
+  "NAT": "B",
+  "WSL": "C"
+ },
+ "e2_conditions": {
+  "PID1": "Y",
+  "SHAM": "X"
+ }
+}

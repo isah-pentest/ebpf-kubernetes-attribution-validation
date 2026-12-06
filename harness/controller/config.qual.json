@@ -1,0 +1,13 @@
+{
+  "kubectl": ["kubectl", "--context", "kind-attrib"],
+  "docker": ["docker"],
+  "namespace": "attrib",
+  "node_container": "attrib-control-plane",
+  "hold_ms": 500, "spacing_s": 1.0, "window_s": 120, "watch_export": true,
+  "event_timeout_s": 60, "port_forward_timeout_s": 20,
+  "locations": {
+    "T-a": {"pod": "target", "container": "a", "remote_port": 8080, "local_port": 18080, "witness_file": "/w/witness-a.jsonl"},
+    "T-b": {"pod": "target", "container": "b", "remote_port": 8081, "local_port": 18081, "witness_file": "/w/witness-b.jsonl"},
+    "D":   {"pod": "decoy",  "container": "a", "remote_port": 8080, "local_port": 18082, "witness_file": "/w/witness-a.jsonl"}
+  }
+}

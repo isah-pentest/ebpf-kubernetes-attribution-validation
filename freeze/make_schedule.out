@@ -1,0 +1,16 @@
+E1 round 1: WSL -> NAT -> HV
+E1 round 2: NAT -> HV -> WSL
+E1 round 3: NAT -> WSL -> HV
+E1 round 4: WSL -> HV -> NAT
+E1 round 5: HV -> NAT -> WSL
+E1 round 6: HV -> WSL -> NAT
+E2-S1: SHAM -> PID1
+E2-S2: PID1 -> SHAM
+E2-S3: SHAM -> PID1
+E2-S4: SHAM -> PID1
+E2-S5: PID1 -> SHAM
+E2-S6: PID1 -> SHAM
+plans: 120
+73a88e7f2dcc336972ba4257d14b52036e0a86933f7b89625002d9795fc7d5b3 schedule.json
+8dc4169cb09474498f171b6447e8a39c4bc4db250114709a3ec09c86290f0b55 plans.sha256
+c5bb26f0d4418d4a420ed18e2329fbdd7ef505a625904540c05d13f6de46a8bf label_key.json

@@ -1,0 +1,5 @@
+E1 A-B: estimate +0.00 pts, p = 1.0000, interval [+0.00, +0.00] pts -> practically negligible under these conditions
+E1 A-C: estimate +0.00 pts, p = 1.0000, interval [+0.00, +0.00] pts -> practically negligible under these conditions
+E1 B-C: estimate +0.00 pts, p = 1.0000, interval [+0.00, +0.00] pts -> practically negligible under these conditions
+E2 X-Y: estimate +0.00 pts, p = 1.0000, interval [+0.00, +0.00] pts -> practically negligible under these conditions
+M events: 0

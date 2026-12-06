@@ -1,0 +1,3 @@
+Contrast,"d_i, units 1-6 (pts)",Estimate (pts),p (two-sided sign-flip),"Interval [min, max] (pts)",Exact coverage (%),Wording (manual 8.3)
+θ1 WSL2 − frx-hv,+0.00 +0.00 +0.00 +0.00 +0.00 +0.00,+0.00,1.0000,"[+0.00, +0.00]",96.9,practically negligible under these conditions
+θ2 PID+1 − sham,+0.00 +0.00 +0.00 +0.00 +0.00 +0.00,+0.00,1.0000,"[+0.00, +0.00]",96.9,practically negligible under these conditions
