@@ -50,8 +50,9 @@ Outputs in `analysis/outputs/`:
 The six steps check file hashes, the frozen schedule and harness, and the ledger chain. They then re-run the confirmatory analysis, regenerate the tables, and re-export the coded dataset from the release copies, comparing each result with the published one. `tools/compare_datasets.py` documents the two expected differences that the release filter introduces. Requires Python 3.10+, with numpy and matplotlib for step 5 (versions in `analysis/python-env.txt`).
 
 ## Data
-Evidence dataset (153 release packages and datasheet): https://doi.org/10.5281/zenodo.24910063
-(DOI reserved; the record is published at article submission).
+Evidence dataset (153 release packages, datasheet and checksums; CC BY 4.0), archived on Zenodo:
+https://doi.org/10.5281/zenodo.24910062 (resolves to the latest version). Verify the archive after download:
+`attrib-evidence-release-v1.tar`, SHA-256 `3630ce03b1c09e3a64a39643f3564f809d0df666c31d85e9c2e5a8d3996dd605`.
 
 The sealed evidence packages stay with the authors. The public copies were produced by
 `harness/analysis/release_filter.py`: witness records only, reduced to identity, PID, namespace, time,
@@ -59,9 +60,9 @@ exec-ID and flag fields; per-event scoring verified identical; privacy scan 0 id
 See `DATASHEET.md`.
 
 ## How to cite
-Please cite the article and the archived version of this repository. Citation metadata are in
-`CITATION.cff`; GitHub shows them under "Cite this repository". The archived version's DOI and the
-article reference will be added on release and publication.
+Please cite the article and the archived version of this repository. Each GitHub release is archived
+on Zenodo with its own DOI. Citation metadata are in `CITATION.cff`; GitHub shows them under "Cite this
+repository". The article reference will be added on publication.
 
 ## Licence
 Code: MIT (`LICENSE`). Data, documentation, figures and tables: CC BY 4.0 (`LICENSE-DATA.md`).
