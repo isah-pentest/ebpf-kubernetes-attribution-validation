@@ -1,0 +1,20 @@
+pkg/process/process.go:622:func Get(execId string) (*ProcessInternal, error) {
+pkg/process/process.go-623-	return procCache.get(execId)
+pkg/process/process.go-624-}
+pkg/process/process.go-625-
+pkg/process/process.go-626-func DumpProcessCache(opts *tetragon.DumpProcessCacheReqArgs) []*tetragon.ProcessInternal {
+pkg/process/process.go-627-	if !option.Config.DisableProcessCache {
+pkg/process/process.go-628-		return procCache.dump(opts)
+pkg/process/process.go-629-	}
+pkg/process/process.go-630-	return []*tetragon.ProcessInternal{}
+pkg/process/process.go-631-}
+pkg/process/process.go-632-
+pkg/process/process.go-633-// This function returns the process cache entries (and not the copies
+pkg/process/process.go-634-// of them as opposed to dump function). Thus any changes to the return
+pkg/process/process.go-635-// value results in affecting the process cache entries.
+pkg/process/process.go-636-// The exception is RefcntOps, which is a snapshot of the counters.
+pkg/process/process.go-637-// This is mainly for tests where we want to check the values of the
+pkg/process/process.go-638-// process cache.
+pkg/process/process.go-639-func GetCacheEntries() []*tetragon.ProcessInternal {
+pkg/process/process.go-640-	return procCache.getEntries()
+pkg/process/process.go-641-}

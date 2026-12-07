@@ -72,3 +72,7 @@ See `DATASHEET.md`.
 ## Licence and citation
 Code: MIT (`LICENSE`). Data, documentation, figures and tables: CC BY 4.0 (`LICENSE-DATA.md`).
 Please cite the article and the archived version of this repository (`CITATION.cff`).
+
+## Exploratory analyses (Part A)
+
+Scripts and outputs of the exploratory analyses added after unblinding are in `analysis/partA/` (see its README).

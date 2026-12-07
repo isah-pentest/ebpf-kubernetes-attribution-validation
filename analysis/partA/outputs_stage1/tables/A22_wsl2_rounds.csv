@@ -1,0 +1,7 @@
+Round,Arm order,WSL2 position,Preceding arm,Parent field %,Max hold s,Held > 5 s
+R1,WSL2 → frx-native → frx-hv,1,(first in round),100.0,0.00,0/239
+R2,frx-native → frx-hv → WSL2,3,frx-hv,0.0,30.00,240/240
+R3,frx-native → WSL2 → frx-hv,2,frx-native,0.0,30.00,240/240
+R4,WSL2 → frx-hv → frx-native,1,(first in round),0.0,29.99,240/240
+R5,frx-hv → frx-native → WSL2,3,frx-native,0.0,30.00,240/240
+R6,frx-hv → WSL2 → frx-native,2,frx-hv,0.0,30.00,240/240

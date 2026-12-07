@@ -1,0 +1,4 @@
+pkg/defaults/defaults.go:66:	DefaultEventCacheNumRetries = 15
+pkg/defaults/defaults.go:67:	DefaultEventCacheRetryDelay = 2
+pkg/defaults/defaults_windows.go:53:	DefaultEventCacheNumRetries = 15
+pkg/defaults/defaults_windows.go:54:	DefaultEventCacheRetryDelay = 2

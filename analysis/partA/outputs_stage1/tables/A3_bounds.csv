@@ -1,0 +1,9 @@
+Group,Failing blocks,Block bound %,Failing runs,Run bound %,Error events,Event bound %
+frx-native,0/6,39.3,0/12,22.1,0/1440,0.208
+frx-hv,0/6,39.3,0/12,22.1,0/1440,0.208
+WSL2,0/6,39.3,0/12,22.1,0/1440,0.208
+sham,0/6,39.3,0/12,22.1,0/1440,0.208
+PID+1,0/6,39.3,0/12,22.1,0/1440,0.208
+E1 (all arms),0/18,15.3,0/36,8.0,0/4320,0.069
+E2 (both conditions),0/12,22.1,0/24,11.7,0/2880,0.104
+All confirmatory blocks,0/30,9.5,0/60,4.9,0/7200,0.042

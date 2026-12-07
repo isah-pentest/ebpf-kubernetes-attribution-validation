@@ -1,0 +1,41 @@
+pkg/eventcache/eventcache.go:32:// Expirer is implemented by messages that hold process references which
+pkg/eventcache/eventcache.go:34:type Expirer interface {
+pkg/eventcache/eventcache.go:35:	Expire(startTime uint64)
+pkg/eventcache/eventcache.go:59:	ErrFailedToGetParentInfo    = errors.New("failed to get parent info from event cache")
+pkg/eventcache/eventcache.go:71:	if option.AncestorsEnabled(eventType) && internal.NeededAncestors() {
+pkg/eventcache/eventcache.go:99:		CacheRetries(ParentInfo).Inc()
+pkg/eventcache/eventcache.go:100:		err = ErrFailedToGetParentInfo
+pkg/eventcache/eventcache.go:175:			if errors.Is(err, ErrFailedToGetParentInfo) {
+pkg/eventcache/eventcache.go:176:				failedFetches.WithLabelValues(eventType, ParentInfo.String()).Inc()
+pkg/eventcache/eventcache.go:184:			if h, ok := event.msg.(Expirer); ok {
+pkg/eventcache/eventcache.go:185:				h.Expire(event.startTime)
+pkg/eventcache/eventcache.go:275:func (ec *Cache) NeededAncestors(parent *process.ProcessInternal, ancestors []*process.ProcessInternal) bool {
+pkg/eventcache/eventcache.go:276:	if parent.NeededAncestors() {
+pkg/eventcache/metrics.go:25:	ParentInfo
+pkg/eventcache/metrics.go:32:	ParentInfo:    "parent_info",
+pkg/eventcache/metrics.go:85:		consts.MetricsNamespace, subsystem, "fetch_retries_total",
+pkg/eventcache/metrics.go:90:		consts.MetricsNamespace, subsystem, "fetch_failures_total",
+pkg/grpc/exec/exec.go:64:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() {
+pkg/grpc/exec/exec.go:65:		// We don't care about an error here, because later we call ec.NeededAncestors,
+pkg/grpc/exec/exec.go:97:				(option.Config.EnableProcessAncestors && ec.NeededAncestors(parent, ancestors))) {
+pkg/grpc/exec/exec.go:230:			eventcache.CacheRetries(eventcache.ParentInfo).Inc()
+pkg/grpc/exec/exec.go:244:	if option.Config.EnableProcessAncestors && internal.NeededAncestors() && !msg.RefCntDone[AncestorsRefCnt] {
+pkg/grpc/exec/exec.go:357:	if option.Config.EnableProcessAncestors && internal.NeededAncestors() {
+pkg/grpc/exec/exec.go:379:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() {
+pkg/grpc/exec/exec.go:393:			option.Config.EnableProcessAncestors && ec.NeededAncestors(parent, ancestors) {
+pkg/grpc/exec/exec.go:433:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() {
+pkg/grpc/exec/exec.go:434:		// We don't care about an error here, because later we call ec.NeededAncestors,
+pkg/grpc/exec/exec.go:498:			(option.Config.EnableProcessAncestors && ec.NeededAncestors(parent, ancestors))) {
+pkg/grpc/exec/exec.go:530:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() {
+pkg/grpc/exec/exec.go:546:		eventcache.CacheRetries(eventcache.ParentInfo).Inc()
+pkg/grpc/exec/exec.go:547:		err = eventcache.ErrFailedToGetParentInfo
+pkg/grpc/exec/exec.go:573:// Expire releases the exit's references once the event cache stops retrying
+pkg/grpc/exec/exec.go:575:func (msg *MsgExitEventUnix) Expire(timestamp uint64) {
+pkg/grpc/exec/exec.go:642:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() && !msg.RefCntDone[AncestorsRefCnt] {
+pkg/grpc/exec/exec.go:660:		eventcache.CacheRetries(eventcache.ParentInfo).Inc()
+pkg/grpc/exec/exec.go:661:		err = eventcache.ErrFailedToGetParentInfo
+pkg/grpc/exec/exec.go:693:	if option.Config.EnableProcessAncestors && proc.NeededAncestors() {
+pkg/grpc/exec/exec.go:700:			option.Config.EnableProcessAncestors && ec.NeededAncestors(parent, ancestors)) {
+pkg/grpc/exec/exec_test_helper.go:1026:	time.Sleep(time.Millisecond * (5 * CacheTimerMs)) // wait for cache to do it's work (but less than eventcache.CacheStrikes iterations)
+pkg/grpc/exec/exec_test_helper.go:1071:	time.Sleep(time.Millisecond * (5 * CacheTimerMs)) // wait for cache to do it's work (but less than eventcache.CacheStrikes iterations)
+pkg/grpc/exec/exec_test_helper.go:1113:	time.Sleep(time.Millisecond * (5 * CacheTimerMs)) // wait for cache to do it's work (but less than eventcache.CacheStrikes iterations)

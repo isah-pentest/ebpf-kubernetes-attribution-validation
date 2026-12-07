@@ -1,0 +1,11 @@
+pkg/option/flags.go:149:	KeyEventCacheRetries    = "event-cache-retries"
+pkg/option/flags.go:150:	KeyEventCacheRetryDelay = "event-cache-retry-delay"
+pkg/option/flags.go:360:	Config.EventCacheNumRetries = viper.GetInt(KeyEventCacheRetries)
+pkg/option/flags.go:361:	Config.EventCacheRetryDelay = viper.GetInt(KeyEventCacheRetryDelay)
+pkg/option/flags.go:479:	for _, key := range []string{KeyProcessCacheSize, KeyProcessCacheGCInterval, KeyEventCacheRetries, KeyEventCacheRetryDelay} {
+pkg/option/flags.go:664:	flags.Int(KeyEventCacheRetries, defaults.DefaultEventCacheNumRetries, "Number of retries for event cache")
+pkg/option/flags.go:665:	flags.Int(KeyEventCacheRetryDelay, defaults.DefaultEventCacheRetryDelay, "Delay in seconds between event cache retries")
+pkg/option/config.go:135:	EventCacheNumRetries int
+pkg/option/config.go:136:	EventCacheRetryDelay int
+pkg/option/config.go:210:		EventCacheNumRetries: defaults.DefaultEventCacheNumRetries,
+pkg/option/config.go:211:		EventCacheRetryDelay: defaults.DefaultEventCacheRetryDelay,

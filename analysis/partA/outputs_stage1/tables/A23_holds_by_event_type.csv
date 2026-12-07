@@ -1,0 +1,11 @@
+Condition,event_type,n with hold,n without hold,held > 5 s,min s,median s,max s
+frx-native,api_exec,720,0,0 (0.0%),0.00,0.00,0.00
+frx-native,in_pod_child,715,5,0 (0.0%),0.00,0.00,0.00
+frx-hv,api_exec,720,0,0 (0.0%),0.00,0.00,0.00
+frx-hv,in_pod_child,714,6,0 (0.0%),0.00,0.00,0.51
+WSL2,api_exec,720,0,600 (83.3%),0.00,28.78,30.00
+WSL2,in_pod_child,719,1,600 (83.4%),0.00,28.82,30.00
+sham,api_exec,720,0,0 (0.0%),0.00,0.00,0.00
+sham,in_pod_child,715,5,0 (0.0%),0.00,0.00,0.00
+PID+1,api_exec,720,0,720 (100.0%),28.00,28.99,30.00
+PID+1,in_pod_child,720,0,720 (100.0%),28.00,29.01,30.00

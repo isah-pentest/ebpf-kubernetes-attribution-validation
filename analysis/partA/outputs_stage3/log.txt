@@ -1,0 +1,6 @@
+input events.jsonl: d0d39b6bc4b3bf63ce84c65e89f9c50af44d95e86506cca23354e5f62bce8f7d (matches study record)
+input label key: c5bb26f0d4418d4a420ed18e2329fbdd7ef505a625904540c05d13f6de46a8bf (matches study record)
+input stage 2 block table: 8e5a4692450ce23527a93eb4519cfd65f08972993b4e79228c58e3e24818158a (matches stage 2 SHA256SUMS)
+input rendered manifest: 23cc72d122b0903a898fd30cff0104c7df7ce6d4f2f9d0dee92d8febb868a21e (~/attrib/build/tetragon/tetragon-1.8.0-attrib-rendered.yaml)
+manifest: event-cache-retries = 15, event-cache-retry-delay = 2 s; window [28, 30] s
+M2: blocks with parent-info retries by depth: depth 0 0/18, depth 1 12/12
