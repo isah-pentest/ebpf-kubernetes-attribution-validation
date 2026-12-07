@@ -18,3 +18,7 @@ keywords:
   - Tetragon
   - ground truth
   - reproducibility
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24910063
+    description: "Evidence dataset (release packages), Zenodo"

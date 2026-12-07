@@ -61,6 +61,9 @@ expected differences that the release filter introduces). Python 3.10+; numpy an
 step 5 (versions in `analysis/python-env.txt`).
 
 ## Data
+Evidence dataset (153 release packages, datasheet): https://doi.org/10.5281/zenodo.24910063
+(DOI reserved; the record is published at article submission).
+
 The sealed evidence packages stay with the authors. The public copies were produced by
 `harness/analysis/release_filter.py`: witness records only, reduced to identity, PID, namespace, time,
 exec-ID and flag fields; per-event scoring verified identical; privacy scan 0 identifying items.

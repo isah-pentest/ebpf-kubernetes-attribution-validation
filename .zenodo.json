@@ -3,11 +3,32 @@
   "upload_type": "software",
   "description": "Frozen harness, protocol files, hash-chained attempt ledger, coded dataset, confirmatory analysis output, tables and figures, and a one-command reproduction script for a ground-truth evaluation of eBPF (Tetragon) process attribution in Kubernetes across bare-metal, Hyper-V and WSL2 hosting environments. The filtered raw evidence packages are archived in a separate Zenodo dataset record.",
   "creators": [
-    {"name": "Mohammed, Isah", "affiliation": "Sam Houston State University"}
+    {
+      "name": "Mohammed, Isah",
+      "affiliation": "Sam Houston State University"
+    }
   ],
   "license": "mit",
-  "keywords": ["digital forensics", "eBPF", "Kubernetes", "process attribution", "Tetragon", "ground truth", "reproducibility"],
+  "keywords": [
+    "digital forensics",
+    "eBPF",
+    "Kubernetes",
+    "process attribution",
+    "Tetragon",
+    "ground truth",
+    "reproducibility"
+  ],
   "related_identifiers": [
-    {"identifier": "10.5281/zenodo.24527302", "relation": "references", "scheme": "doi"}
+    {
+      "identifier": "10.5281/zenodo.24527302",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24910063",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
   ]
 }
