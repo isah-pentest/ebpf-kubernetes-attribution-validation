@@ -1,0 +1,174 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false,
+  "properties": {
+    "N_verified": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "counts": {
+      "additionalProperties": false,
+      "properties": {
+        "C": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "L": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "M": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "U": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "X": {
+          "minimum": 0,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "C",
+        "U",
+        "M",
+        "L",
+        "X"
+      ],
+      "type": "object"
+    },
+    "flags": {
+      "additionalProperties": {
+        "minimum": 0,
+        "type": "integer"
+      },
+      "type": "object"
+    },
+    "inputs_sha256": {
+      "additionalProperties": {
+        "pattern": "^[0-9a-f]{64}$",
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "intended": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "metrics": {
+      "additionalProperties": false,
+      "properties": {
+        "F_prime_S6": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "L_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "M_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "U_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "conditional_accuracy": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "contradiction_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "fidelity_F": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "pid_consistency": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "recovery": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "verification_rate": {
+          "maximum": 1,
+          "minimum": 0,
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "fidelity_F",
+        "recovery",
+        "conditional_accuracy",
+        "M_rate",
+        "U_rate",
+        "L_rate",
+        "contradiction_rate",
+        "pid_consistency",
+        "verification_rate",
+        "F_prime_S6"
+      ],
+      "type": "object"
+    },
+    "scorer_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "counts",
+    "flags",
+    "N_verified",
+    "intended",
+    "metrics",
+    "inputs_sha256",
+    "scorer_sha256"
+  ],
+  "title": "Scorer summary output",
+  "type": "object"
+}

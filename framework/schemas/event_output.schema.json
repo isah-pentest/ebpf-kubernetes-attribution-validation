@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false,
+  "properties": {
+    "class": {
+      "enum": [
+        "C",
+        "M",
+        "U",
+        "L",
+        "X"
+      ]
+    },
+    "controller_records": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "event_type": {
+      "type": "string"
+    },
+    "flags": {
+      "items": {
+        "enum": [
+          "multi_nonce_record",
+          "late_only",
+          "duplicate",
+          "contradiction",
+          "incomplete_duplicate"
+        ]
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "lifecycle_records": {
+      "minimum": 0,
+      "type": "integer"
+    },
+    "location": {
+      "type": "string"
+    },
+    "nonce": {
+      "type": "string"
+    },
+    "pid_check": {
+      "additionalProperties": {
+        "type": "boolean"
+      },
+      "type": "object"
+    },
+    "records": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "class": {
+            "enum": [
+              "C",
+              "M",
+              "U"
+            ]
+          },
+          "matches_location": {
+            "type": "string"
+          },
+          "reason": {
+            "enum": [
+              "host_level",
+              "missing_field"
+            ]
+          }
+        },
+        "required": [
+          "class"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "nonce",
+    "location",
+    "event_type",
+    "flags",
+    "lifecycle_records",
+    "controller_records",
+    "class"
+  ],
+  "title": "Scorer per-event output line",
+  "type": "object"
+}

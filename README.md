@@ -35,6 +35,7 @@ coded, and the frozen confirmatory analysis was run once and hashed before the l
 | `analysis/outputs/`, `analysis/make_outputs.py` | tables (CSV, Markdown, LaTeX), figures (PDF, PNG), `captions.md`, and the script that produced them |
 | `analysis/partA/` | exploratory analyses added after unblinding, with scripts and outputs (see its README) |
 | `tools/` | close-out check of the evidence stores; dataset comparison used by `reproduce.sh` |
+| `framework/` | added in v1.1.0: scorer specification, JSON Schemas, conformance vectors, verification tools and a scorer with an adapter interface (see `framework/README.md`); `harness/` and `freeze/` are unchanged |
 | `docs/` | preregistered analysis plan (PDF) |
 
 Outputs in `analysis/outputs/`:

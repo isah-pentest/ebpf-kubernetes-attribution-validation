@@ -1,0 +1,69 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": true,
+  "description": "Fields read by attrib_scorer.py. nonce, location, event_type and identity are required; verified defaults to false (event scored X) and oracle_subset to false when absent.",
+  "properties": {
+    "event_type": {
+      "type": "string"
+    },
+    "expected_pids": {
+      "additionalProperties": {
+        "type": [
+          "integer",
+          "null"
+        ]
+      },
+      "type": "object"
+    },
+    "identity": {
+      "additionalProperties": false,
+      "properties": {
+        "container_id": {
+          "type": "string"
+        },
+        "container_name": {
+          "type": "string"
+        },
+        "namespace": {
+          "type": "string"
+        },
+        "pod_name": {
+          "type": "string"
+        },
+        "pod_uid": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "pod_name",
+        "pod_uid",
+        "container_id",
+        "container_name"
+      ],
+      "type": "object"
+    },
+    "location": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "nonce": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "oracle_subset": {
+      "type": "boolean"
+    },
+    "verified": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "nonce",
+    "location",
+    "event_type",
+    "identity"
+  ],
+  "title": "Ground-truth line (one JSON object per intended event)",
+  "type": "object"
+}

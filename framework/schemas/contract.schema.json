@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": true,
+  "description": "Keys read by attrib_scorer.py. Other keys (documentation, pid_fields, api_definitions) are allowed and ignored by the scorer.",
+  "properties": {
+    "binary_field": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "container_id_normalisation": {
+      "additionalProperties": true,
+      "properties": {
+        "lowercase": {
+          "type": "boolean"
+        },
+        "min_prefix_match_length": {
+          "minimum": 1,
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "strip_runtime_prefix": {
+          "type": "boolean"
+        }
+      },
+      "type": "object"
+    },
+    "contract_version": {
+      "type": "string"
+    },
+    "contracted_record_key": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "identity_fields": {
+      "additionalProperties": false,
+      "properties": {
+        "container_id": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "container_name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "namespace": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pod_name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pod_uid": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "namespace",
+        "pod_name",
+        "pod_uid",
+        "container_id",
+        "container_name"
+      ],
+      "type": "object"
+    },
+    "lifecycle_record_keys": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "nonce_field": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "pod_object": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "sensor": {
+      "type": "string"
+    },
+    "sensor_version": {
+      "type": "string"
+    },
+    "witness_binary": {
+      "minLength": 1,
+      "type": "string"
+    }
+  },
+  "required": [
+    "contracted_record_key",
+    "nonce_field",
+    "binary_field",
+    "witness_binary",
+    "pod_object",
+    "identity_fields"
+  ],
+  "title": "Field contract (sensor- and version-specific)",
+  "type": "object"
+}

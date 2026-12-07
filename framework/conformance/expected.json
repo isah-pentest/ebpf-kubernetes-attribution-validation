@@ -1,0 +1,218 @@
+{
+  "cases": {
+    "00000000000000000000000000000001": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000002": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000003": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000004": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": "T-b"
+    },
+    "00000000000000000000000000000005": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": "D"
+    },
+    "00000000000000000000000000000006": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": "unknown"
+    },
+    "00000000000000000000000000000007": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": "unknown"
+    },
+    "00000000000000000000000000000008": {
+      "class": "U",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000009": {
+      "class": "U",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000000a": {
+      "class": "L",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000000b": {
+      "class": "L",
+      "controller_records": 0,
+      "flags": [
+        "late_only"
+      ],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000000c": {
+      "class": "X",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000000d": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [
+        "contradiction",
+        "duplicate"
+      ],
+      "lifecycle_records": 0,
+      "match": "T-b"
+    },
+    "0000000000000000000000000000000e": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [
+        "duplicate"
+      ],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000000f": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [
+        "duplicate",
+        "incomplete_duplicate"
+      ],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000010": {
+      "class": "L",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 1,
+      "match": null
+    },
+    "00000000000000000000000000000011": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 1,
+      "match": null
+    },
+    "00000000000000000000000000000012": {
+      "class": "L",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000013": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000014": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [
+        "multi_nonce_record"
+      ],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000015": {
+      "class": "M",
+      "controller_records": 0,
+      "flags": [
+        "multi_nonce_record"
+      ],
+      "lifecycle_records": 0,
+      "match": "T-a"
+    },
+    "00000000000000000000000000000016": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000017": {
+      "class": "C",
+      "controller_records": 0,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000018": {
+      "class": "L",
+      "controller_records": 2,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "00000000000000000000000000000019": {
+      "class": "C",
+      "controller_records": 2,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    },
+    "0000000000000000000000000000001a": {
+      "class": "U",
+      "controller_records": 1,
+      "flags": [],
+      "lifecycle_records": 0,
+      "match": null
+    }
+  },
+  "counts": {
+    "C": 11,
+    "L": 5,
+    "M": 6,
+    "U": 3,
+    "X": 1
+  },
+  "description": "Expected scorer results for the 26 conformance cases (contract v1.0, Tetragon 1.8.0 record shape).",
+  "pid_check": {
+    "00000000000000000000000000000016": {
+      "process.pid": true,
+      "process.pod.container.pid": true
+    },
+    "00000000000000000000000000000017": {
+      "process.pid": false,
+      "process.pod.container.pid": true
+    }
+  }
+}

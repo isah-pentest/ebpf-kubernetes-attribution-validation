@@ -1,0 +1,1 @@
+{"process_exec": {"process": {"arguments": "--nonce 0000000000000000000000000000000b", "binary": "/witness", "pid": 1234, "pod": {"container": {"id": "containerd://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "name": "a", "pid": 7}, "name": "target", "namespace": "attrib", "uid": "uid-target"}}}}
