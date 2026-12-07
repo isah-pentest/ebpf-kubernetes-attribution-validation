@@ -5,7 +5,13 @@
   "creators": [
     {
       "name": "Mohammed, Isah",
-      "affiliation": "Sam Houston State University"
+      "affiliation": "Sam Houston State University",
+      "orcid": "0009-0008-0618-744X"
+    },
+    {
+      "name": "Shashidhar, Narasimha K.",
+      "affiliation": "Sam Houston State University",
+      "orcid": "0000-0002-4877-158X"
     }
   ],
   "license": "mit",

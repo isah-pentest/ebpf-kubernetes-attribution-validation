@@ -10,6 +10,11 @@ authors:
   - family-names: Mohammed
     given-names: Isah
     affiliation: Sam Houston State University
+    orcid: "https://orcid.org/0009-0008-0618-744X"
+  - family-names: Shashidhar
+    given-names: Narasimha K.
+    affiliation: Sam Houston State University
+    orcid: "https://orcid.org/0000-0002-4877-158X"
 keywords:
   - digital forensics
   - eBPF
