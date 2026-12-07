@@ -18,3 +18,7 @@ Example (stage 1, from the repository root):
 
     python3 analysis/partA/partA_stage1_analysis.py --dataset analysis/dataset --results analysis/results.json \
       --key analysis/label_key.opened.json --schedule freeze/schedule.json --out /tmp/partA-stage1
+
+## Clock-domain check
+
+A later exploratory check of the export hold (record time against controller issue and completion times) is in `clock_domain/`; see its README.
