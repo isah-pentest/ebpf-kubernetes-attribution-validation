@@ -1,5 +1,5 @@
 {
-  "title": "Validating eBPF Process Attribution for Kubernetes Forensics: A Ground-Truth Evaluation Across Hosting Environments (code, protocol and analysis)",
+  "title": "Ground-Truth Validation of eBPF Process Attribution to Kubernetes Containers Across Hosting Environments (code, protocol and analysis)",
   "upload_type": "software",
   "description": "Frozen harness, protocol files, hash-chained attempt ledger, coded dataset, confirmatory analysis output, tables and figures, and a one-command reproduction script for a ground-truth evaluation of eBPF (Tetragon) process attribution in Kubernetes across bare-metal, Hyper-V and WSL2 hosting environments. The filtered raw evidence packages are archived in a separate Zenodo dataset record.",
   "creators": [

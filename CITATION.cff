@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite the article and this archived version."
-title: "Validating eBPF Process Attribution for Kubernetes Forensics: A Ground-Truth Evaluation Across Hosting Environments (code, protocol and analysis)"
+message: "If you use this software or data, please cite the article (preferred citation) and this archived version."
+title: "Ground-Truth Validation of eBPF Process Attribution to Kubernetes Containers Across Hosting Environments (code, protocol and analysis)"
 type: software
 version: "1.1.1"
+doi: 10.5281/zenodo.24960622
 license: MIT
 repository-code: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
 url: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
@@ -23,7 +24,24 @@ keywords:
   - Tetragon
   - ground truth
   - reproducibility
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.24910062
-    description: "Evidence dataset (release packages), Zenodo, all versions"
+# After acceptance: add volume, issue, number and doi to the article below, and update version and doi above at the next release.
+preferred-citation:
+  type: article
+  title: "Ground-Truth Validation of eBPF Process Attribution to Kubernetes Containers Across Hosting Environments"
+  journal: "Electronics"
+  year: 2026
+  authors:
+    - family-names: Mohammed
+      given-names: Isah
+    - family-names: Shashidhar
+      given-names: Narasimha K.
+references:
+  - type: data
+    title: "Ground-Truth Evidence for eBPF Process Attribution in Kubernetes across Hosting Environments (Release Packages, v1.0.1)"
+    doi: 10.5281/zenodo.24917371
+    year: 2026
+    authors:
+      - family-names: Mohammed
+        given-names: Isah
+      - family-names: Shashidhar
+        given-names: Narasimha K.
