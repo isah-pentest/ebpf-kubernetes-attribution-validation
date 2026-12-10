@@ -1,0 +1,13 @@
+== probe_staging_c/PROBE-WSL-1c-t0
+entry started after 66 s: key 398 start 99.73 s /usr/lib/systemd/systemd
+61 ('kernel program', 'exited', 'PID not a key')
+220 ('kernel program', 'no exit record', 'PID not a key')
+72 ('scan (procFS)', 'no exit record', 'PID is a key')
+kernel-program records without exit record and not a key, by binary: {'/usr/local/sbin/runc': 26, '/usr/bin/unpigz': 18, '/bin/sh': 17, '/usr/bin/grep': 15, '/proc/self/fd/6': 13, '/usr/sbin/iptables': 12, '/usr/local/bin/containerd-shim-runc-v2': 12, '/usr/bin/ps': 8}
+== probe_staging_c/PROBE-WSL-1c-t1
+entry started after 66 s: key 1919 start 147.07 s /usr/lib/systemd/systemd
+entry started after 66 s: key 398 start 99.73 s /usr/lib/systemd/systemd
+180 ('kernel program', 'exited', 'PID not a key')
+692 ('kernel program', 'no exit record', 'PID not a key')
+72 ('scan (procFS)', 'no exit record', 'PID is a key')
+kernel-program records without exit record and not a key, by binary: {'/bin/sh': 130, '/usr/bin/grep': 126, '/usr/bin/ps': 64, '/usr/bin/ls': 62, '/usr/local/sbin/runc': 36, '/usr/bin/cat': 27, '/usr/sbin/iptables': 26, '/proc/self/fd/6': 23}

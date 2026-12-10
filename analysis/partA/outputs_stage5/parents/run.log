@@ -1,0 +1,21 @@
+7200 scored witness records in 33 blocks (expected 7200 in 30 confirmatory blocks)
+event types found: ['api_exec', 'in_pod_child']
+
+parent binary by event type and field presence (all blocks):
+   ('api_exec', 'containerd-shim-runc-v2', 0) 746
+   ('api_exec', 'containerd-shim-runc-v2', 1) 2215
+   ('api_exec', 'runc', 0) 574
+   ('api_exec', 'runc', 1) 65
+   ('in_pod_child', 'trigger', 0) 1320
+   ('in_pod_child', 'trigger', 1) 2280
+
+pod relation (event type, parent binary, relation, field):
+   ('api_exec', 'containerd-shim-runc-v2', 'parent_no_pod', 'field') 2215
+   ('api_exec', 'containerd-shim-runc-v2', 'parent_no_pod', 'no_field') 746
+   ('api_exec', 'runc', 'parent_no_pod', 'field') 65
+   ('api_exec', 'runc', 'parent_no_pod', 'no_field') 574
+   ('in_pod_child', 'trigger', 'same_container', 'field') 2280
+   ('in_pod_child', 'trigger', 'same_container', 'no_field') 1320
+
+PID lookup against exact lookup (blocks with the field):
+   differs 0 agrees 4560

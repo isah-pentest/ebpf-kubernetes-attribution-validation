@@ -1,0 +1,17 @@
+[gate HV] 2026-12-09T23:49:03Z
+PASS kernel 7.0.0-38-generic
+PASS package list 48e7425205c7… (now 48e7425205c7…)
+PASS harness files equal the freeze
+PASS plans equal the freeze
+PASS build files equal the freeze
+PASS kind and kubectl binaries
+PASS runtime held (docker.io containerd runc)
+PASS automatic apt updates off
+PASS node image 1aac8018…
+PASS no kind cluster
+PASS every attempt in staging is sealed
+PASS E2 wrapper off at session start
+     chrony: 50484330 (PHC0) offset 0.000001552 s
+PASS chrony leap status Normal
+PASS chrony offset <= 1 ms
+[gate HV] ALL PASS

@@ -1,0 +1,376 @@
+== t0
+label t0 kernel 7.0.0-38-generic uptime_s 21414.83 proc entries 225 ns_last_pid 13826
+keys: 228 entries, PID 0..13881; highest five [13823, 13825, 13826, 13838, 13881]
+records: startup scan 60 distinct PIDs, 59 are keys; kernel programs 183 distinct PIDs, 17 are keys
+canary (new process): distro PID 13838, sensor PID 13838, in keys: True
+pre-canary (existed before the sensor; replaced its program during the probe): distro PID 10473; startup-scan record PID 10473; kernel record PID 10473
+  distro PID 10473: is a key: True; time field of its entry 21414.85 s after boot
+  scan-record PID 10473: is a key: True; time field of its entry 21414.85 s after boot
+  kernel-record PID 10473: is a key: True; time field of its entry 21414.85 s after boot
+  scan-record PID minus distro PID: 0
+  kernel-record PID minus distro PID: 0
+  the task started 21379.31 s after boot; kernel exec record at 21415.39 s
+containerd: distro PID 10103 (NSpid [10103]) in keys: True; kernel PID 10746 in keys: True
+containerd: distro PID 10968 (NSpid [10968, 138]) in keys: True; kernel PID 10746 in keys: True
+ktime0_parents: 0 distinct parent PIDs, 0 are keys
+label t0  uptime_s 21414.83  table entries 228
+value starts with the key PID in 228 of 228 entries; start times 0.0..21417.0 s after boot
+live processes 226; entries matched to a live process by start time (tolerance 0.25 s): 225 of 228
+  key minus distro PID over matched pairs: min -107, max 83, 60 distinct values
+newest table entry started 21417.00 s after boot; live processes that started later: 0
+canary: started 21414.94 s after boot; later than the newest table entry by -2.06 s; matched=True
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):126/126  [2400,2410):1/1  [12100,12110):1/1  [15030,15040):1/1  [17100,17110):1/1  [18680,18690):1/1  [18940,18950):1/1  [19230,19240):1/1  [19420,19430):3/3  [19450,19460):3/3  [19460,19470):2/2  [20540,20550):1/1  [20560,20570):2/2  [20630,20640):1/1  [20700,20710):2/2  [20740,20750):1/1  [20790,20800):2/2  [20840,20850):1/1  [20930,20940):1/1  [20950,20960):1/1  [20970,20980):1/1  [21100,21110):1/1  [21250,21260):1/1  [21260,21270):1/1  [21270,21280):2/2  [21290,21300):1/1  [21370,21380):13/12  [21380,21390):21/21  [21390,21400):9/9  [21400,21410):12/12  [21410,21420):11/11
+export: 183 exec records from the kernel programs, first at about 21405.0 s after boot, last 21417.5 s
+PROBE-SHAM-1-t0: 228 entries, 60 scan PIDs, 169 entries that are not scan PIDs
+  key 2: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2: kthreadd NSpid [2] started 0.1 s
+  key 3: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3: pool_workqueue_release NSpid [3] started 0.1 s
+  key 4: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 4: kworker/R-rcu_gp NSpid [4] started 0.1 s
+  key 5: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 5: kworker/R-sync_wq NSpid [5] started 0.1 s
+  key 6: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 6: kworker/R-kvfree_rcu_reclaim NSpid [6] started 0.1 s
+  key 7: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 7: kworker/R-slub_flushwq NSpid [7] started 0.1 s
+  key 8: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8: kworker/R-netns NSpid [8] started 0.1 s
+  key 10: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10: kworker/0:0H-kblockd NSpid [10] started 0.1 s
+  key 13: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13: kworker/R-mm_percpu_wq NSpid [13] started 0.1 s
+  key 14: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 14: ksoftirqd/0 NSpid [14] started 0.1 s
+  key 15: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 15: rcu_preempt NSpid [15] started 0.1 s
+  key 16: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 16: rcu_exp_par_gp_kthread_worker/0 NSpid [16] started 0.1 s
+  key 17: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 17: rcu_exp_gp_kthread_worker NSpid [17] started 0.1 s
+  key 18: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 18: migration/0 NSpid [18] started 0.1 s
+  key 19: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 19: kprobe-optimizer NSpid [19] started 0.1 s
+  key 20: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 20: idle_inject/0 NSpid [20] started 0.1 s
+  key 21: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 21: cpuhp/0 NSpid [21] started 0.1 s
+  key 22: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 22: cpuhp/2 NSpid [22] started 0.1 s
+  key 23: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 23: idle_inject/2 NSpid [23] started 0.1 s
+  key 24: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 24: migration/2 NSpid [24] started 0.1 s
+  key 25: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 25: ksoftirqd/2 NSpid [25] started 0.1 s
+  key 27: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 27: kworker/2:0H-kblockd NSpid [27] started 0.1 s
+  key 28: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 28: cpuhp/4 NSpid [28] started 0.1 s
+  key 29: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 29: idle_inject/4 NSpid [29] started 0.1 s
+  key 30: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 30: migration/4 NSpid [30] started 0.1 s
+  key 31: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 31: ksoftirqd/4 NSpid [31] started 0.1 s
+  key 33: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 33: kworker/4:0H-kblockd NSpid [33] started 0.1 s
+  key 34: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 34: cpuhp/6 NSpid [34] started 0.1 s
+  key 35: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 35: idle_inject/6 NSpid [35] started 0.1 s
+  key 36: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 36: migration/6 NSpid [36] started 0.1 s
+  key 37: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 37: ksoftirqd/6 NSpid [37] started 0.1 s
+  key 39: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 39: kworker/6:0H-kblockd NSpid [39] started 0.1 s
+  key 40: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 40: cpuhp/1 NSpid [40] started 0.1 s
+  key 41: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 41: idle_inject/1 NSpid [41] started 0.1 s
+  key 42: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 42: migration/1 NSpid [42] started 0.1 s
+  key 43: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 43: ksoftirqd/1 NSpid [43] started 0.1 s
+  key 45: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 45: kworker/1:0H-kblockd NSpid [45] started 0.1 s
+  key 46: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 46: cpuhp/3 NSpid [46] started 0.1 s
+  key 47: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 47: idle_inject/3 NSpid [47] started 0.1 s
+  key 48: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 48: migration/3 NSpid [48] started 0.1 s
+  key 49: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 49: ksoftirqd/3 NSpid [49] started 0.1 s
+  key 51: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 51: kworker/3:0H-kblockd NSpid [51] started 0.1 s
+  key 52: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 52: cpuhp/5 NSpid [52] started 0.1 s
+  key 53: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 53: idle_inject/5 NSpid [53] started 0.1 s
+  key 54: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 54: migration/5 NSpid [54] started 0.1 s
+  key 55: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 55: ksoftirqd/5 NSpid [55] started 0.1 s
+  key 57: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 57: kworker/5:0H-kblockd NSpid [57] started 0.1 s
+  key 58: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 58: cpuhp/7 NSpid [58] started 0.1 s
+  key 59: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 59: idle_inject/7 NSpid [59] started 0.1 s
+  key 60: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 60: migration/7 NSpid [60] started 0.1 s
+  key 61: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 61: ksoftirqd/7 NSpid [61] started 0.1 s
+  key 63: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 63: kworker/7:0H-kblockd NSpid [63] started 0.1 s
+  key 64: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 64: kdevtmpfs NSpid [64] started 0.1 s
+  key 65: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 65: kworker/R-inet_frag_wq NSpid [65] started 0.1 s
+  key 66: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 66: rcu_tasks_kthread NSpid [66] started 0.1 s
+  key 67: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 67: rcu_tasks_rude_kthread NSpid [67] started 0.1 s
+  key 68: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 68: kauditd NSpid [68] started 0.1 s
+  key 69: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 69: khungtaskd NSpid [69] started 0.1 s
+  key 70: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 70: oom_reaper NSpid [70] started 0.1 s
+  key 72: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 72: kworker/R-writeback NSpid [72] started 0.1 s
+  key 74: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 74: kcompactd0 NSpid [74] started 0.1 s
+  key 75: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 75: ksmd NSpid [75] started 0.1 s
+  key 76: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 76: khugepaged NSpid [76] started 0.1 s
+  key 77: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 77: kworker/R-kblockd NSpid [77] started 0.1 s
+  key 78: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 78: kworker/R-blkcg_punt_bio NSpid [78] started 0.1 s
+  key 79: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 79: kworker/R-kintegrityd NSpid [79] started 0.1 s
+  key 80: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 80: irq/9-acpi NSpid [80] started 0.1 s
+  key 88: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 88: kworker/R-tpm_dev_wq NSpid [88] started 0.1 s
+  key 89: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 89: kworker/R-ata_sff NSpid [89] started 0.1 s
+  key 90: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 90: kworker/R-md_bitmap NSpid [90] started 0.1 s
+  key 91: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 91: kworker/R-md_llbitmap_io NSpid [91] started 0.1 s
+  key 92: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 92: kworker/R-md_llbitmap_unplug NSpid [92] started 0.1 s
+  key 93: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 93: kworker/R-edac-poller NSpid [93] started 0.1 s
+  key 94: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 94: kworker/R-devfreq_wq NSpid [94] started 0.1 s
+  key 95: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 95: watchdogd NSpid [95] started 0.1 s
+  key 96: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 96: kworker/R-quota_events_unbound NSpid [96] started 0.1 s
+  key 97: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 97: kswapd0 NSpid [97] started 0.1 s
+  key 98: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 98: ecryptfs-kthread NSpid [98] started 0.1 s
+  key 99: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 99: kworker/R-kthrotld NSpid [99] started 0.1 s
+  key 100: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 100: kworker/R-acpi_thermal_pm NSpid [100] started 0.1 s
+  key 101: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 101: kworker/R-mld NSpid [101] started 0.1 s
+  key 102: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 102: kworker/R-ipv6_addrconf NSpid [102] started 0.1 s
+  key 103: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 103: kworker/R-kstrp NSpid [103] started 0.1 s
+  key 105: table time 0.12; kernel exec record with this PID: none; named as parent in 0 records; live host PID 105: kworker/u33:0 NSpid [105] started 0.1 s
+  key 116: table time 0.18; kernel exec record with this PID: none; named as parent in 0 records; live host PID 116: kworker/R-charger_manager NSpid [116] started 0.2 s
+  key 348: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 348: kworker/R-hv_vmbus_con NSpid [348] started 0.4 s
+  key 349: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 349: kworker/R-hv_vmbus_rescind NSpid [349] started 0.4 s
+  key 350: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 350: kworker/R-hv_pri_chan NSpid [350] started 0.4 s
+  key 351: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 351: kworker/R-hv_sub_chan NSpid [351] started 0.4 s
+  key 359: table time 0.43; kernel exec record with this PID: none; named as parent in 0 records; live host PID 359: scsi_eh_0 NSpid [359] started 0.4 s
+  key 360: table time 0.43; kernel exec record with this PID: none; named as parent in 0 records; live host PID 360: kworker/R-scsi_tmf_0 NSpid [360] started 0.4 s
+  key 401: table time 0.5; kernel exec record with this PID: none; named as parent in 0 records; live host PID 401: kworker/2:1H-kblockd NSpid [401] started 0.5 s
+  key 414: table time 0.57; kernel exec record with this PID: none; named as parent in 0 records; live host PID 414: kworker/5:1H-kblockd NSpid [414] started 0.6 s
+  key 422: table time 1.29; kernel exec record with this PID: none; named as parent in 0 records; live host PID 422: jbd2/sda2-8 NSpid [422] started 1.3 s
+  key 423: table time 1.29; kernel exec record with this PID: none; named as parent in 0 records; live host PID 423: kworker/R-ext4-rsv-conversion NSpid [423] started 1.3 s
+  key 489: table time 1.44; kernel exec record with this PID: none; named as parent in 0 records; live host PID 489: kworker/4:1H-kblockd NSpid [489] started 1.4 s
+  key 540: table time 1.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 540: kworker/R-kmpathd NSpid [540] started 1.6 s
+  key 541: table time 1.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 541: kworker/R-kmpath_handlerd NSpid [541] started 1.6 s
+  key 565: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 565: kworker/6:1H-kblockd NSpid [565] started 1.6 s
+  key 567: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 567: kworker/0:1H-kblockd NSpid [567] started 1.6 s
+  key 570: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 570: kworker/3:1H-kblockd NSpid [570] started 1.6 s
+  key 589: table time 1.68; kernel exec record with this PID: none; named as parent in 0 records; live host PID 589: psimon NSpid [589] started 1.7 s
+  key 654: table time 1.76; kernel exec record with this PID: none; named as parent in 0 records; live host PID 654: hv_balloon NSpid [654] started 1.8 s
+  key 677: table time 1.79; kernel exec record with this PID: none; named as parent in 0 records; live host PID 677: card1-crtc0 NSpid [677] started 1.8 s
+  key 724: table time 2.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 724: kworker/1:1H-kblockd NSpid [724] started 2.6 s
+  key 950: table time 3.69; kernel exec record with this PID: none; named as parent in 0 records; live host PID 950: kworker/R-cfg80211 NSpid [950] started 3.7 s
+  key 1302: table time 4.31; kernel exec record with this PID: none; named as parent in 0 records; live host PID 1302: kworker/7:1H-kblockd NSpid [1302] started 4.3 s
+  key 2180: table time 12105.75; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2180: kworker/2:2-mm_percpu_wq NSpid [2180] started 12105.8 s
+  key 2326: table time 15031.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2326: kworker/7:0-events NSpid [2326] started 15031.1 s
+  key 2392: table time 17107.48; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2392: kworker/u32:0-events_unbound NSpid [2392] started 17107.5 s
+  key 2440: table time 18682.39; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2440: kworker/u32:1-events_power_efficient NSpid [2440] started 18682.4 s
+  key 2479: table time 18940.21; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2479: kworker/6:0-events NSpid [2479] started 18940.2 s
+  key 2487: table time 19235.99; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2487: kworker/1:1-events NSpid [2487] started 19236.0 s
+  key 2631: table time 19455.83; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2631: kworker/4:2-cgroup_release NSpid [2631] started 19455.8 s
+  key 3036: table time 20543.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3036: kworker/3:1-events NSpid [3036] started 20543.1 s
+  key 3037: table time 20563.03; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3037: kworker/6:1-events NSpid [3037] started 20563.0 s
+  key 3038: table time 20563.85; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3038: kworker/0:1-mm_percpu_wq NSpid [3038] started 20563.8 s
+  key 3398: table time 20634.58; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3398: kworker/5:0-mm_percpu_wq NSpid [3398] started 20634.6 s
+  key 3403: table time 20707.35; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3403: kworker/u32:3-flush-8:0 NSpid [3403] started 20707.3 s
+  key 3404: table time 20707.35; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3404: kworker/u32:4-events_power_efficient NSpid [3404] started 20707.3 s
+  key 3405: table time 20742.74; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3405: kworker/2:0-events NSpid [3405] started 20742.7 s
+  key 5977: table time 20790.77; kernel exec record with this PID: none; named as parent in 0 records; live host PID 5977: kworker/7:2-events NSpid [5977] started 20790.8 s
+  key 6377: table time 20796.25; kernel exec record with this PID: none; named as parent in 0 records; live host PID 6377: kworker/1:0-events NSpid [6377] started 20796.2 s
+  key 7973: table time 20848.95; kernel exec record with this PID: none; named as parent in 0 records; live host PID 7973: kworker/3:0-cgroup_bpf_destroy NSpid [7973] started 20849.0 s
+  key 8658: table time 20939.92; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8658: kworker/4:1-events NSpid [8658] started 20939.9 s
+  key 8896: table time 20956.56; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8896: kworker/5:2-events NSpid [8896] started 20956.6 s
+  key 9099: table time 20974.51; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9099: kworker/0:4-events NSpid [9099] started 20974.5 s
+  key 9864: table time 21102.16; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9864: kworker/6:2-mm_percpu_wq NSpid [9864] started 21102.2 s
+  key 9893: table time 21254.82; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9893: kworker/2:1-events NSpid [9893] started 21254.8 s
+  key 9894: table time 21260.24; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9894: kworker/1:2-events NSpid [9894] started 21260.2 s
+  key 9929: table time 21276.46; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9929: kworker/4:0-events NSpid [9929] started 21276.5 s
+  key 9930: table time 21276.47; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9930: kworker/0:0-events NSpid [9930] started 21276.5 s
+  key 9936: table time 21291.85; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9936: kworker/5:1-cgroup_free NSpid [9936] started 21291.8 s
+  key 10096: table time 21375.71; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10096: psimon NSpid [10096] started 21375.7 s
+  key 10327: table time 21376.13; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10327: kworker/3:2-events NSpid [10327] started 21376.1 s
+  key 10712: table time 21379.98; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10712: kworker/u32:2-events_unbound NSpid [10712] started 21380.0 s
+  key 10954: table time 21380.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10954: kworker/6:3 NSpid [10954] started 21380.4 s
+  key 11459: table time 21381.75; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11459: pause NSpid [11459, 427, 1] started 21381.8 s
+  key 11467: table time 21381.77; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11467: pause NSpid [11467, 435, 1] started 21381.8 s
+  key 11475: table time 21381.77; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11475: pause NSpid [11475, 443, 1] started 21381.8 s
+  key 11481: table time 21381.77; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11481: pause NSpid [11481, 449, 1] started 21381.8 s
+  key 11756: table time 21382.33; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11756: kworker/7:1-events NSpid [11756] started 21382.3 s
+  key 11783: table time 21385.55; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11783: psimon NSpid [11783] started 21385.5 s
+  key 12605: table time 21393.88; kernel exec record with this PID: none; named as parent in 0 records; live host PID 12605: pause NSpid [12605, 1091, 1] started 21393.9 s
+  key 12626: table time 21393.89; kernel exec record with this PID: none; named as parent in 0 records; live host PID 12626: pause NSpid [12626, 1112, 1] started 21393.9 s
+  key 13118: table time 21404.63; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 5 records; live host PID 13118: containerd-shim NSpid [13118, 1603] started 21404.6 s
+  key 13148: table time 21404.64; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 5 records; live host PID 13148: containerd-shim NSpid [13148, 1633] started 21404.6 s
+  key 13158: table time 21404.66; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13158: pause NSpid [13158, 1643, 1] started 21404.6 s
+  key 13180: table time 21404.65; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 5 records; live host PID 13180: containerd-shim NSpid [13180, 1665] started 21404.6 s
+  key 13194: table time 21404.65; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 5 records; live host PID 13194: containerd-shim NSpid [13194, 1679] started 21404.6 s
+  key 13241: table time 21404.67; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13241: pause NSpid [13241, 1726, 1] started 21404.7 s
+  key 13249: table time 21404.68; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13249: pause NSpid [13249, 1734, 1] started 21404.7 s
+  key 13265: table time 21404.68; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13265: pause NSpid [13265, 1750, 1] started 21404.7 s
+  key 13335: table time 21404.74; kernel exec record with this PID: /usr/bin/tetragon-operator; named as parent in 1 records; live host PID 13335: tetragon-operat NSpid [13335, 1820, 1] started 21404.7 s
+  key 13415: table time 21404.96; kernel exec record with this PID: /usr/local/bin/local-path-provisioner; named as parent in 1 records; live host PID 13415: local-path-prov NSpid [13415, 1900, 1] started 21404.9 s
+  key 13460: table time 21405.01; kernel exec record with this PID: /coredns; named as parent in 1 records; live host PID 13460: coredns NSpid [13460, 1945, 1] started 21405.0 s
+  key 13488: table time 21405.03; kernel exec record with this PID: /coredns; named as parent in 1 records; live host PID 13488: coredns NSpid [13488, 1973, 1] started 21405.0 s
+  key 13627: table time 21414.6; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 8 records; live host PID 13627: containerd-shim NSpid [13627, 2091] started 21414.6 s
+  key 13648: table time 21414.61; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 5 records; live host PID 13648: containerd-shim NSpid [13648, 2112] started 21414.6 s
+  key 13684: table time 21414.64; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13684: pause NSpid [13684, 2148, 1] started 21414.6 s
+  key 13692: table time 21414.64; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13692: pause NSpid [13692, 2156, 1] started 21414.6 s
+  key 13736: table time 21414.69; kernel exec record with this PID: /trigger; named as parent in 1 records; live host PID 13736: trigger NSpid [13736, 2200, 1] started 21414.7 s
+  key 13744: table time 21414.69; kernel exec record with this PID: /trigger; named as parent in 1 records; live host PID 13744: trigger NSpid [13744, 2208, 1] started 21414.7 s
+  key 13799: table time 21414.73; kernel exec record with this PID: /trigger; named as parent in 1 records; live host PID 13799: trigger NSpid [13799, 2263, 1] started 21414.7 s
+  key 13823: table time 21414.8; kernel exec record with this PID: /usr/bin/sudo; named as parent in 1 records; live host PID 13823: sudo NSpid [13823] started 21414.8 s
+  key 13825: table time 21414.81; kernel exec record with this PID: none; named as parent in 1 records; live host PID 13825: sudo NSpid [13825] started 21414.8 s
+  key 13826: table time 21414.81; kernel exec record with this PID: /usr/bin/python3; named as parent in 4 records; live host PID 13826: python3 NSpid [13826] started 21414.8 s
+  key 13838: table time 21414.95; kernel exec record with this PID: /bin/sleep; named as parent in 0 records; live host PID 13838: sleep NSpid [13838] started 21414.9 s
+  key 13881: table time 21417.0; kernel exec record with this PID: none; named as parent in 0 records; no live process with this host PID
+== t1
+label t1 kernel 7.0.0-38-generic uptime_s 21498.66 proc entries 225 ns_last_pid 14556
+keys: 228 entries, PID 0..14607; highest five [14553, 14555, 14556, 14566, 14607]
+records: startup scan 66 distinct PIDs, 64 are keys; kernel programs 347 distinct PIDs, 24 are keys
+canary (new process): distro PID 14566, sensor PID 14566, in keys: True
+containerd: distro PID 10103 (NSpid [10103]) in keys: True; kernel PID 10746 in keys: True
+containerd: distro PID 10968 (NSpid [10968, 138]) in keys: True; kernel PID 10746 in keys: True
+ktime0_parents: 0 distinct parent PIDs, 0 are keys
+label t1  uptime_s 21498.66  table entries 228
+value starts with the key PID in 228 of 228 entries; start times 0.0..21500.7 s after boot
+live processes 226; entries matched to a live process by start time (tolerance 0.25 s): 225 of 228
+  key minus distro PID over matched pairs: min -107, max 83, 60 distinct values
+newest table entry started 21500.73 s after boot; live processes that started later: 0
+canary: started 21498.67 s after boot; later than the newest table entry by -2.06 s; matched=True
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):126/126  [2400,2410):1/1  [12100,12110):1/1  [15030,15040):1/1  [17100,17110):1/1  [18680,18690):1/1  [18940,18950):1/1  [19230,19240):1/1  [19420,19430):3/3  [19450,19460):3/3  [19460,19470):2/2  [20540,20550):1/1  [20560,20570):2/2  [20630,20640):1/1  [20700,20710):2/2  [20740,20750):1/1  [20790,20800):2/2  [20840,20850):1/1  [20930,20940):1/1  [20950,20960):1/1  [20970,20980):1/1  [21100,21110):1/1  [21250,21260):1/1  [21260,21270):1/1  [21270,21280):2/2  [21290,21300):1/1  [21370,21380):12/11  [21380,21390):21/21  [21390,21400):9/9  [21400,21410):12/12  [21410,21420):7/7  [21470,21480):1/1  [21490,21500):4/4
+export: 347 exec records from the kernel programs, first at about 21404.9 s after boot, last 21501.1 s
+PROBE-SHAM-1-t1: 228 entries, 66 scan PIDs, 164 entries that are not scan PIDs
+  key 2: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2: kthreadd NSpid [2] started 0.1 s
+  key 3: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3: pool_workqueue_release NSpid [3] started 0.1 s
+  key 4: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 4: kworker/R-rcu_gp NSpid [4] started 0.1 s
+  key 5: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 5: kworker/R-sync_wq NSpid [5] started 0.1 s
+  key 6: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 6: kworker/R-kvfree_rcu_reclaim NSpid [6] started 0.1 s
+  key 7: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 7: kworker/R-slub_flushwq NSpid [7] started 0.1 s
+  key 8: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8: kworker/R-netns NSpid [8] started 0.1 s
+  key 10: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10: kworker/0:0H-kblockd NSpid [10] started 0.1 s
+  key 13: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 13: kworker/R-mm_percpu_wq NSpid [13] started 0.1 s
+  key 14: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 14: ksoftirqd/0 NSpid [14] started 0.1 s
+  key 15: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 15: rcu_preempt NSpid [15] started 0.1 s
+  key 16: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 16: rcu_exp_par_gp_kthread_worker/0 NSpid [16] started 0.1 s
+  key 17: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 17: rcu_exp_gp_kthread_worker NSpid [17] started 0.1 s
+  key 18: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 18: migration/0 NSpid [18] started 0.1 s
+  key 19: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 19: kprobe-optimizer NSpid [19] started 0.1 s
+  key 20: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 20: idle_inject/0 NSpid [20] started 0.1 s
+  key 21: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 21: cpuhp/0 NSpid [21] started 0.1 s
+  key 22: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 22: cpuhp/2 NSpid [22] started 0.1 s
+  key 23: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 23: idle_inject/2 NSpid [23] started 0.1 s
+  key 24: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 24: migration/2 NSpid [24] started 0.1 s
+  key 25: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 25: ksoftirqd/2 NSpid [25] started 0.1 s
+  key 27: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 27: kworker/2:0H-kblockd NSpid [27] started 0.1 s
+  key 28: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 28: cpuhp/4 NSpid [28] started 0.1 s
+  key 29: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 29: idle_inject/4 NSpid [29] started 0.1 s
+  key 30: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 30: migration/4 NSpid [30] started 0.1 s
+  key 31: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 31: ksoftirqd/4 NSpid [31] started 0.1 s
+  key 33: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 33: kworker/4:0H-kblockd NSpid [33] started 0.1 s
+  key 34: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 34: cpuhp/6 NSpid [34] started 0.1 s
+  key 35: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 35: idle_inject/6 NSpid [35] started 0.1 s
+  key 36: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 36: migration/6 NSpid [36] started 0.1 s
+  key 37: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 37: ksoftirqd/6 NSpid [37] started 0.1 s
+  key 39: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 39: kworker/6:0H-kblockd NSpid [39] started 0.1 s
+  key 40: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 40: cpuhp/1 NSpid [40] started 0.1 s
+  key 41: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 41: idle_inject/1 NSpid [41] started 0.1 s
+  key 42: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 42: migration/1 NSpid [42] started 0.1 s
+  key 43: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 43: ksoftirqd/1 NSpid [43] started 0.1 s
+  key 45: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 45: kworker/1:0H-kblockd NSpid [45] started 0.1 s
+  key 46: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 46: cpuhp/3 NSpid [46] started 0.1 s
+  key 47: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 47: idle_inject/3 NSpid [47] started 0.1 s
+  key 48: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 48: migration/3 NSpid [48] started 0.1 s
+  key 49: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 49: ksoftirqd/3 NSpid [49] started 0.1 s
+  key 51: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 51: kworker/3:0H-kblockd NSpid [51] started 0.1 s
+  key 52: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 52: cpuhp/5 NSpid [52] started 0.1 s
+  key 53: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 53: idle_inject/5 NSpid [53] started 0.1 s
+  key 54: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 54: migration/5 NSpid [54] started 0.1 s
+  key 55: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 55: ksoftirqd/5 NSpid [55] started 0.1 s
+  key 57: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 57: kworker/5:0H-kblockd NSpid [57] started 0.1 s
+  key 58: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 58: cpuhp/7 NSpid [58] started 0.1 s
+  key 59: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 59: idle_inject/7 NSpid [59] started 0.1 s
+  key 60: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 60: migration/7 NSpid [60] started 0.1 s
+  key 61: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 61: ksoftirqd/7 NSpid [61] started 0.1 s
+  key 63: table time 0.05; kernel exec record with this PID: none; named as parent in 0 records; live host PID 63: kworker/7:0H-kblockd NSpid [63] started 0.1 s
+  key 64: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 64: kdevtmpfs NSpid [64] started 0.1 s
+  key 65: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 65: kworker/R-inet_frag_wq NSpid [65] started 0.1 s
+  key 66: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 66: rcu_tasks_kthread NSpid [66] started 0.1 s
+  key 67: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 67: rcu_tasks_rude_kthread NSpid [67] started 0.1 s
+  key 68: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 68: kauditd NSpid [68] started 0.1 s
+  key 69: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 69: khungtaskd NSpid [69] started 0.1 s
+  key 70: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 70: oom_reaper NSpid [70] started 0.1 s
+  key 72: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 72: kworker/R-writeback NSpid [72] started 0.1 s
+  key 74: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 74: kcompactd0 NSpid [74] started 0.1 s
+  key 75: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 75: ksmd NSpid [75] started 0.1 s
+  key 76: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 76: khugepaged NSpid [76] started 0.1 s
+  key 77: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 77: kworker/R-kblockd NSpid [77] started 0.1 s
+  key 78: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 78: kworker/R-blkcg_punt_bio NSpid [78] started 0.1 s
+  key 79: table time 0.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 79: kworker/R-kintegrityd NSpid [79] started 0.1 s
+  key 80: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 80: irq/9-acpi NSpid [80] started 0.1 s
+  key 88: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 88: kworker/R-tpm_dev_wq NSpid [88] started 0.1 s
+  key 89: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 89: kworker/R-ata_sff NSpid [89] started 0.1 s
+  key 90: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 90: kworker/R-md_bitmap NSpid [90] started 0.1 s
+  key 91: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 91: kworker/R-md_llbitmap_io NSpid [91] started 0.1 s
+  key 92: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 92: kworker/R-md_llbitmap_unplug NSpid [92] started 0.1 s
+  key 93: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 93: kworker/R-edac-poller NSpid [93] started 0.1 s
+  key 94: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 94: kworker/R-devfreq_wq NSpid [94] started 0.1 s
+  key 95: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 95: watchdogd NSpid [95] started 0.1 s
+  key 96: table time 0.07; kernel exec record with this PID: none; named as parent in 0 records; live host PID 96: kworker/R-quota_events_unbound NSpid [96] started 0.1 s
+  key 97: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 97: kswapd0 NSpid [97] started 0.1 s
+  key 98: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 98: ecryptfs-kthread NSpid [98] started 0.1 s
+  key 99: table time 0.1; kernel exec record with this PID: none; named as parent in 0 records; live host PID 99: kworker/R-kthrotld NSpid [99] started 0.1 s
+  key 100: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 100: kworker/R-acpi_thermal_pm NSpid [100] started 0.1 s
+  key 101: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 101: kworker/R-mld NSpid [101] started 0.1 s
+  key 102: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 102: kworker/R-ipv6_addrconf NSpid [102] started 0.1 s
+  key 103: table time 0.11; kernel exec record with this PID: none; named as parent in 0 records; live host PID 103: kworker/R-kstrp NSpid [103] started 0.1 s
+  key 105: table time 0.12; kernel exec record with this PID: none; named as parent in 0 records; live host PID 105: kworker/u33:0 NSpid [105] started 0.1 s
+  key 116: table time 0.18; kernel exec record with this PID: none; named as parent in 0 records; live host PID 116: kworker/R-charger_manager NSpid [116] started 0.2 s
+  key 348: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 348: kworker/R-hv_vmbus_con NSpid [348] started 0.4 s
+  key 349: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 349: kworker/R-hv_vmbus_rescind NSpid [349] started 0.4 s
+  key 350: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 350: kworker/R-hv_pri_chan NSpid [350] started 0.4 s
+  key 351: table time 0.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 351: kworker/R-hv_sub_chan NSpid [351] started 0.4 s
+  key 359: table time 0.43; kernel exec record with this PID: none; named as parent in 0 records; live host PID 359: scsi_eh_0 NSpid [359] started 0.4 s
+  key 360: table time 0.43; kernel exec record with this PID: none; named as parent in 0 records; live host PID 360: kworker/R-scsi_tmf_0 NSpid [360] started 0.4 s
+  key 401: table time 0.5; kernel exec record with this PID: none; named as parent in 0 records; live host PID 401: kworker/2:1H-kblockd NSpid [401] started 0.5 s
+  key 414: table time 0.57; kernel exec record with this PID: none; named as parent in 0 records; live host PID 414: kworker/5:1H-kblockd NSpid [414] started 0.6 s
+  key 422: table time 1.29; kernel exec record with this PID: none; named as parent in 0 records; live host PID 422: jbd2/sda2-8 NSpid [422] started 1.3 s
+  key 423: table time 1.29; kernel exec record with this PID: none; named as parent in 0 records; live host PID 423: kworker/R-ext4-rsv-conversion NSpid [423] started 1.3 s
+  key 489: table time 1.44; kernel exec record with this PID: none; named as parent in 0 records; live host PID 489: kworker/4:1H-kblockd NSpid [489] started 1.4 s
+  key 540: table time 1.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 540: kworker/R-kmpathd NSpid [540] started 1.6 s
+  key 541: table time 1.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 541: kworker/R-kmpath_handlerd NSpid [541] started 1.6 s
+  key 565: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 565: kworker/6:1H-kblockd NSpid [565] started 1.6 s
+  key 567: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 567: kworker/0:1H-kblockd NSpid [567] started 1.6 s
+  key 570: table time 1.63; kernel exec record with this PID: none; named as parent in 0 records; live host PID 570: kworker/3:1H-kblockd NSpid [570] started 1.6 s
+  key 589: table time 1.68; kernel exec record with this PID: none; named as parent in 0 records; live host PID 589: psimon NSpid [589] started 1.7 s
+  key 654: table time 1.76; kernel exec record with this PID: none; named as parent in 0 records; live host PID 654: hv_balloon NSpid [654] started 1.8 s
+  key 677: table time 1.79; kernel exec record with this PID: none; named as parent in 0 records; live host PID 677: card1-crtc0 NSpid [677] started 1.8 s
+  key 724: table time 2.6; kernel exec record with this PID: none; named as parent in 0 records; live host PID 724: kworker/1:1H-kblockd NSpid [724] started 2.6 s
+  key 950: table time 3.69; kernel exec record with this PID: none; named as parent in 0 records; live host PID 950: kworker/R-cfg80211 NSpid [950] started 3.7 s
+  key 1302: table time 4.31; kernel exec record with this PID: none; named as parent in 0 records; live host PID 1302: kworker/7:1H-kblockd NSpid [1302] started 4.3 s
+  key 2180: table time 12105.75; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2180: kworker/2:2-mm_percpu_wq NSpid [2180] started 12105.8 s
+  key 2326: table time 15031.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2326: kworker/7:0-events NSpid [2326] started 15031.1 s
+  key 2392: table time 17107.48; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2392: kworker/u32:0-events_power_efficient NSpid [2392] started 17107.5 s
+  key 2440: table time 18682.39; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2440: kworker/u32:1-flush-8:0 NSpid [2440] started 18682.4 s
+  key 2479: table time 18940.21; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2479: kworker/6:0-events NSpid [2479] started 18940.2 s
+  key 2487: table time 19235.99; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2487: kworker/1:1-events NSpid [2487] started 19236.0 s
+  key 2631: table time 19455.83; kernel exec record with this PID: none; named as parent in 0 records; live host PID 2631: kworker/4:2-cgroup_release NSpid [2631] started 19455.8 s
+  key 3036: table time 20543.06; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3036: kworker/3:1-events NSpid [3036] started 20543.1 s
+  key 3037: table time 20563.03; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3037: kworker/6:1-mm_percpu_wq NSpid [3037] started 20563.0 s
+  key 3038: table time 20563.85; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3038: kworker/0:1-mm_percpu_wq NSpid [3038] started 20563.8 s
+  key 3398: table time 20634.58; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3398: kworker/5:0-mm_percpu_wq NSpid [3398] started 20634.6 s
+  key 3403: table time 20707.35; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3403: kworker/u32:3-flush-8:0 NSpid [3403] started 20707.3 s
+  key 3404: table time 20707.35; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3404: kworker/u32:4-flush-8:0 NSpid [3404] started 20707.3 s
+  key 3405: table time 20742.74; kernel exec record with this PID: none; named as parent in 0 records; live host PID 3405: kworker/2:0-events NSpid [3405] started 20742.7 s
+  key 5977: table time 20790.77; kernel exec record with this PID: none; named as parent in 0 records; live host PID 5977: kworker/7:2-events NSpid [5977] started 20790.8 s
+  key 6377: table time 20796.25; kernel exec record with this PID: none; named as parent in 0 records; live host PID 6377: kworker/1:0-events NSpid [6377] started 20796.2 s
+  key 7973: table time 20848.95; kernel exec record with this PID: none; named as parent in 0 records; live host PID 7973: kworker/3:0-cgroup_bpf_destroy NSpid [7973] started 20849.0 s
+  key 8658: table time 20939.92; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8658: kworker/4:1-events NSpid [8658] started 20939.9 s
+  key 8896: table time 20956.56; kernel exec record with this PID: none; named as parent in 0 records; live host PID 8896: kworker/5:2-events NSpid [8896] started 20956.6 s
+  key 9099: table time 20974.51; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9099: kworker/0:4-events NSpid [9099] started 20974.5 s
+  key 9864: table time 21102.16; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9864: kworker/6:2-events NSpid [9864] started 21102.2 s
+  key 9893: table time 21254.82; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9893: kworker/2:1-events NSpid [9893] started 21254.8 s
+  key 9894: table time 21260.24; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9894: kworker/1:2-events NSpid [9894] started 21260.2 s
+  key 9929: table time 21276.46; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9929: kworker/4:0-events NSpid [9929] started 21276.5 s
+  key 9930: table time 21276.47; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9930: kworker/0:0-events NSpid [9930] started 21276.5 s
+  key 9936: table time 21291.85; kernel exec record with this PID: none; named as parent in 0 records; live host PID 9936: kworker/5:1-events NSpid [9936] started 21291.8 s
+  key 10096: table time 21375.71; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10096: psimon NSpid [10096] started 21375.7 s
+  key 10327: table time 21376.13; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10327: kworker/3:2-events NSpid [10327] started 21376.1 s
+  key 10712: table time 21379.98; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10712: kworker/u32:2-events_power_efficient NSpid [10712] started 21380.0 s
+  key 10954: table time 21380.42; kernel exec record with this PID: none; named as parent in 0 records; live host PID 10954: kworker/6:3 NSpid [10954] started 21380.4 s
+  key 11756: table time 21382.33; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11756: kworker/7:1-events NSpid [11756] started 21382.3 s
+  key 11783: table time 21385.55; kernel exec record with this PID: none; named as parent in 0 records; live host PID 11783: psimon NSpid [11783] started 21385.5 s
+  key 13118: table time 21404.63; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 6 records; live host PID 13118: containerd-shim NSpid [13118, 1603] started 21404.6 s
+  key 13148: table time 21404.64; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 6 records; live host PID 13148: containerd-shim NSpid [13148, 1633] started 21404.6 s
+  key 13158: table time 21404.66; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13158: pause NSpid [13158, 1643, 1] started 21404.6 s
+  key 13180: table time 21404.65; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 6 records; live host PID 13180: containerd-shim NSpid [13180, 1665] started 21404.6 s
+  key 13194: table time 21404.65; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 6 records; live host PID 13194: containerd-shim NSpid [13194, 1679] started 21404.6 s
+  key 13241: table time 21404.67; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13241: pause NSpid [13241, 1726, 1] started 21404.7 s
+  key 13249: table time 21404.68; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13249: pause NSpid [13249, 1734, 1] started 21404.7 s
+  key 13265: table time 21404.68; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13265: pause NSpid [13265, 1750, 1] started 21404.7 s
+  key 13335: table time 21404.74; kernel exec record with this PID: /usr/bin/tetragon-operator; named as parent in 1 records; live host PID 13335: tetragon-operat NSpid [13335, 1820, 1] started 21404.7 s
+  key 13415: table time 21404.96; kernel exec record with this PID: /usr/local/bin/local-path-provisioner; named as parent in 1 records; live host PID 13415: local-path-prov NSpid [13415, 1900, 1] started 21404.9 s
+  key 13460: table time 21405.01; kernel exec record with this PID: /coredns; named as parent in 1 records; live host PID 13460: coredns NSpid [13460, 1945, 1] started 21405.0 s
+  key 13488: table time 21405.03; kernel exec record with this PID: /coredns; named as parent in 1 records; live host PID 13488: coredns NSpid [13488, 1973, 1] started 21405.0 s
+  key 13627: table time 21414.6; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 24 records; live host PID 13627: containerd-shim NSpid [13627, 2091] started 21414.6 s
+  key 13648: table time 21414.61; kernel exec record with this PID: /usr/local/bin/containerd-shim-runc-v2; named as parent in 12 records; live host PID 13648: containerd-shim NSpid [13648, 2112] started 21414.6 s
+  key 13684: table time 21414.64; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13684: pause NSpid [13684, 2148, 1] started 21414.6 s
+  key 13692: table time 21414.64; kernel exec record with this PID: /pause; named as parent in 0 records; live host PID 13692: pause NSpid [13692, 2156, 1] started 21414.6 s
+  key 13736: table time 21414.69; kernel exec record with this PID: /trigger; named as parent in 4 records; live host PID 13736: trigger NSpid [13736, 2200, 1] started 21414.7 s
+  key 13744: table time 21414.69; kernel exec record with this PID: /trigger; named as parent in 4 records; live host PID 13744: trigger NSpid [13744, 2208, 1] started 21414.7 s
+  key 13799: table time 21414.73; kernel exec record with this PID: /trigger; named as parent in 4 records; live host PID 13799: trigger NSpid [13799, 2263, 1] started 21414.7 s
+  key 14409: table time 21475.59; kernel exec record with this PID: /usr/bin/sleep; named as parent in 0 records; live host PID 14409: sleep NSpid [14409] started 21475.6 s
+  key 14553: table time 21498.64; kernel exec record with this PID: /usr/bin/sudo; named as parent in 1 records; live host PID 14553: sudo NSpid [14553] started 21498.6 s
+  key 14555: table time 21498.64; kernel exec record with this PID: none; named as parent in 1 records; live host PID 14555: sudo NSpid [14555] started 21498.6 s
+  key 14556: table time 21498.64; kernel exec record with this PID: /usr/bin/python3; named as parent in 4 records; live host PID 14556: python3 NSpid [14556] started 21498.6 s
+  key 14566: table time 21498.68; kernel exec record with this PID: /bin/sleep; named as parent in 0 records; live host PID 14566: sleep NSpid [14566] started 21498.7 s
+  key 14607: table time 21500.73; kernel exec record with this PID: none; named as parent in 0 records; no live process with this host PID

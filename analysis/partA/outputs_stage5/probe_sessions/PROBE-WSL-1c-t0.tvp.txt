@@ -1,0 +1,9 @@
+label t0  uptime_s 76.18  table entries 73
+value starts with the key PID in 73 of 73 entries; start times 0.0..99.7 s after boot
+live processes 92; entries matched to a live process by start time (tolerance 0.25 s): 69 of 73
+  key minus distro PID over matched pairs: min -29, max 44, 18 distinct values
+newest table entry started 99.73 s after boot; live processes that started later: 0
+canary: started 76.20 s after boot; later than the newest table entry by -23.53 s; matched=False
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):23/23  [10,20):18/18  [40,50):17/17  [50,60):2/2  [60,70):9/9  [70,80):23/0
+export: 281 exec records from the kernel programs, first at about 64.1 s after boot, last 106.8 s

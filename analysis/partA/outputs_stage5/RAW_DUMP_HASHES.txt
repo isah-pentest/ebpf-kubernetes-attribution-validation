@@ -1,0 +1,214 @@
+# Raw process-table dumps. Retained by the authors; NOT part of this repository, because they list every process
+# of the machines. Part A: each dump folder written by process_table_probe.py, with the SHA-256 of every file as
+# written at run time (its SHA256SUMS, verified again by collect_stage5.sh) and the size in bytes of every file.
+
+== PROBE-PID1-1-t0  (SHA256SUMS file: dc7f9aa3bb0ec3236628ce54edd84c4de46d03f584110f04f747c2692ec7cc16)
+d0576e55635adf54bf3d32bca83a49afd0f5f5d872b08f225feafcf7d6769711  execve_map.json
+cf7bd9fd5c087cfe50cc328d222edd3a67f95721d035e29089f573087348b415  export.jsonl
+16bbb3a6e0b11bea1eb2faa9e83b82afea1b690e941b6d28aaf42acd7c771535  maps.txt
+143168511d5939ee30c291b32604880869ed783fc3a56ed510bd148657169486  probe.json
+e5f004aaf99ba4511373099cec7871dc583b8d4f734025ce4d654ab5b2548fc3  proc_list.json
+# sizes in bytes
+223871  execve_map.json
+689003  export.jsonl
+4199  maps.txt
+2289  probe.json
+31974  proc_list.json
+
+== PROBE-PID1-1-t1  (SHA256SUMS file: 8b46a362126761b582a6d769fd107cd497d48f9cd73df6243d5525119a484f13)
+a3f84cb2933d84061b09a9f83fcf3aa59557f52eaee89a870c8c03d5a37a5206  execve_map.json
+de040d9cd4a66de54e7880b21334c88bb3a06bd0bc63db9596f402700f5d02cc  export.jsonl
+16bbb3a6e0b11bea1eb2faa9e83b82afea1b690e941b6d28aaf42acd7c771535  maps.txt
+97c19ff21558c568b905d80839c697ca1bf4b63ca260b86b29ec967c738cad27  probe.json
+c0be5512bd0ce4615e8d4de88c3ca5fc992d3943d84c2a5d2867a54569fb4ba5  proc_list.json
+# sizes in bytes
+259702  execve_map.json
+1470235  export.jsonl
+4199  maps.txt
+1718  probe.json
+32230  proc_list.json
+
+== PROBE-SHAM-1-t0  (SHA256SUMS file: 123172dc2764291360c0a2d22c3b34f77c7140fa7db4deaaa8fc34da4f0e781c)
+8ce1d8fce90d4b73847b03e78f9c82536cc1a114781b1c54547b27509dfae498  execve_map.json
+ca345eac9caa2b9ff4f5539c60fb52502f87ec105141874b030913883434d4ed  export.jsonl
+fbe07b2b05d4c5b792a3c9a63db73f88cd7c615f42574226b47ee63b52d56237  maps.txt
+9c5c0c7f76bf331b83c8d8a1e2d25ea5bd6d3321b4036f83968ba544f1f3097d  probe.json
+f0475b9e081412bc7bbbd49132a40d696124d67bf2f43d8f6147abf5ebe4bc4e  proc_list.json
+# sizes in bytes
+1644229  execve_map.json
+1169541  export.jsonl
+4215  maps.txt
+2384  probe.json
+31427  proc_list.json
+
+== PROBE-SHAM-1-t1  (SHA256SUMS file: c4213c45862645bd27afa9f1fdb645a484ff131e2e20047abc99931017792e8a)
+ac8327c3a13fbebd7209522d3064e797de7d8ed67cb20099e9ec3050c3e8062e  execve_map.json
+ac7c6638c9a3eb0a1729e95163431a9ac76cdd4d23611b60b7d4c114949cb145  export.jsonl
+fbe07b2b05d4c5b792a3c9a63db73f88cd7c615f42574226b47ee63b52d56237  maps.txt
+0d6840ce2eaff0ebb9d15042f087f023ca8a6dea6547e8af114084ecbf5ac5f7  probe.json
+3295a35e5adafc701dab3b508b7c36aba807cdffb0afbfd7f656f79d5ff8f515  proc_list.json
+# sizes in bytes
+1644231  execve_map.json
+2068260  export.jsonl
+4215  maps.txt
+1807  probe.json
+31414  proc_list.json
+
+== PROBE-WSL-1-t0  (SHA256SUMS file: 123efe8a2d9b0d4db8a96156adfdd0922295df61642558f5eda595b89f6e1da1)
+ce78bbe76dcbb65dacd345553138664207859c935e7732cb668dfd66530b5375  execve_map.json
+3640156fb9766c95db2c17236b889ab9d55b9abc8278817db1fc74122fe41bc9  export.jsonl
+809401d0d5a4846fce65f31d282c4b1887411207e92a9e5da8072e038ff08f92  maps.txt
+8754d6ed72b547e38025968d12628f07899ae98690861b61ac946ee6af848980  probe.json
+# sizes in bytes
+534857  execve_map.json
+845304  export.jsonl
+3896  maps.txt
+1561  probe.json
+
+== PROBE-WSL-1-t1  (SHA256SUMS file: e413d6ff8457dc4ecb07bf79c1082a98e960683304f70ce35bdf12e00a3e157d)
+15f02b7c8f4b6a82865c543c29e4ea0f0397d18d3304c71b9eecaa674f929d8a  execve_map.json
+2651609d5364dfc2506e000c9a8250f5a30b77bbf7dec810ca2c84d7f5f75595  export.jsonl
+809401d0d5a4846fce65f31d282c4b1887411207e92a9e5da8072e038ff08f92  maps.txt
+10284b0ca61f65ddfeb582904793ebf58e5e6f0569ae5c74f40d7a5459a08ed6  probe.json
+# sizes in bytes
+542090  execve_map.json
+1898574  export.jsonl
+3896  maps.txt
+1560  probe.json
+
+== PROBE-WSL-1b-t0  (SHA256SUMS file: 51b319460fb0694e4e3ab4a7c807880282acb7ae9e232b2b03d12adc119753f9)
+1c707e55790992643dd2b0a7f83a1ac39f66a682c3cfc8c74983a144560fad9d  execve_map.json
+ef39f547d020a370a473cee7a3eb83e258297a01d82bedf654459223ffdb0f32  export.jsonl
+31986a8904a4482fec05988d8208edc5775121b7ba9b489acb0eb120e6773d95  maps.txt
+7e2da4f5289b158276958289a44abfee800f03616da207b943d071d9367ea2db  probe.json
+# sizes in bytes
+512604  execve_map.json
+819155  export.jsonl
+3897  maps.txt
+1547  probe.json
+
+== PROBE-WSL-1b-t1  (SHA256SUMS file: 14a106f3cffe4d74dbf9579875c6583273cbefbb53b5ec5eeaad305bf9939dcc)
+1c707e55790992643dd2b0a7f83a1ac39f66a682c3cfc8c74983a144560fad9d  execve_map.json
+69cb338315e86715159fd0307827697fa07099a7f544bb5ebc2fac8547044629  export.jsonl
+31986a8904a4482fec05988d8208edc5775121b7ba9b489acb0eb120e6773d95  maps.txt
+f2a3102045259d30bc0a2ceee236701752e53ee11e1512508a18a9be59bfe5ac  probe.json
+# sizes in bytes
+512604  execve_map.json
+897083  export.jsonl
+3897  maps.txt
+1547  probe.json
+
+== PROBE-WSL-1c-t0  (SHA256SUMS file: 3becc7bf33b3dc8da79769bfb9a12069fd22fb84ba5c8a063ccd0e5186030a72)
+bce1909d609aa6c0ca2b26de94811ea3b612d7aa1345feceab5adc24fb789960  execve_map.json
+aebd7708fbef06eea5c259c776727fec182293b5cf09b7d0751feae47484bd70  export.jsonl
+768ec02a9af041d94e34c115e5aab999f91a15097dc6ec17a2f3765b9786301d  maps.txt
+fe487f1f2cc97bdfd61c4d3beee9b28adf2f2e9db75ec5439eb3ac56dd84b5cb  probe.json
+aa2a00055ab1ff2300296272c4b03f4283d89d2623b1066883f06fd46bc980a4  proc_list.json
+# sizes in bytes
+527425  execve_map.json
+852838  export.jsonl
+3896  maps.txt
+1610  probe.json
+12570  proc_list.json
+
+== PROBE-WSL-1c-t1  (SHA256SUMS file: 9212f8ce39e64b77b4d972399e592f354e091015ebc2cabfd79794a5a88352fa)
+ab61919232a94c96ef6f6c06da694be268913ded6cde247179706219fea11e21  execve_map.json
+93b515a42886925b4b0d80f46e07eadf0dd977f940b5c1a53ce77fc917222a81  export.jsonl
+768ec02a9af041d94e34c115e5aab999f91a15097dc6ec17a2f3765b9786301d  maps.txt
+3eceaf266748ea3c648e96dc7baad21e96a10903f7486773bcd71cdacd56c282  probe.json
+e935d4db4cde4f1eb3189c5a41638dc04ac6e1634ccfe70da6f2dd5393500831  proc_list.json
+# sizes in bytes
+534652  execve_map.json
+2368321  export.jsonl
+3896  maps.txt
+1611  probe.json
+12574  proc_list.json
+
+== PROBE-WSL-1d-t0  (SHA256SUMS file: dade8f53d9704d271a8d38d2eb7e15ec30e62a6adc96888d5f225d4225a7a8d4)
+845f23c07437b8e58f64cbe00898da6e3cf5763d5d8b564ac52ad0122e6da103  execve_map.json
+b31e3267eb19d293441c8837731fd6c7cd8de00e3c0dca1848786ca32eccf9db  export.jsonl
+b4c1370aedbef4c0c9a448fc489c3a62b696fc1dd88b9d731d7527ab6849efe2  maps.txt
+67ef179a3adbb99ff7d91a7420af43002318fda481bbb67b7d6f4c9f853104fc  probe.json
+02efdeb00f31ba34ee657a5b2cb47a03a0e4b53270ba1542bff59afdcc457e65  proc_list.json
+# sizes in bytes
+527387  execve_map.json
+794279  export.jsonl
+3895  maps.txt
+1610  probe.json
+12549  proc_list.json
+
+== PROBE-WSL-1d-t1  (SHA256SUMS file: 2c5149ec41a905b365aa394e1f785c6fc46182bba8d993983ee2f98d933482d7)
+e848395dbae8415fbb5db7e56d8e390f8141f881281db252d37e839da1e73020  execve_map.json
+77a3b98dfd23ffe4cf1fd4c809f5f04af31555fe09528abcc7250bcfe3bea205  export.jsonl
+b4c1370aedbef4c0c9a448fc489c3a62b696fc1dd88b9d731d7527ab6849efe2  maps.txt
+137264fe7e44c31b6ec6938d25e54ebf49748e38768e143a02b8bb8bbb652b0a  probe.json
+42424dbabd69c5eaf5cfb4681e40d8216d4a89f7c98cd5d65717807c5baf86e0  proc_list.json
+# sizes in bytes
+534613  execve_map.json
+2387510  export.jsonl
+3895  maps.txt
+1611  probe.json
+12553  proc_list.json
+
+== PROBE-WSL-1e-t0  (SHA256SUMS file: 271b8f964952722541107f714180ae598ddcd32e7523ab376c9941cf7592feaf)
+9faf995d9d6e6ac8d1da6431634b4d7ed3a8cd5459adcb3ed3ff3ea32bccb16f  execve_map.json
+adae25a2631e2b0e8846426a8633b3a19bb4c2bfea33a5db8a65101dba034bd3  export.jsonl
+00e0940337849a373971ab2f2e8934dbed8d5130d9c225e3ea08fa6297c5e178  maps.txt
+f9c7dc32fa2bc136fd7ab071c580315416e3cd56c3515ef870a0dd49ca9ebc9d  probe.json
+ecf91983c092a0eeed7929bd4c3ebfc8559ddea686d79e1ba482f76ced819787  proc_list.json
+# sizes in bytes
+541751  execve_map.json
+853323  export.jsonl
+3895  maps.txt
+2336  probe.json
+12700  proc_list.json
+
+== PROBE-WSL-1e-t1  (SHA256SUMS file: dcd8655459e5d62cc2e88efdfa5e9586984b87a8c66175836b08c65b0af77972)
+0f64473df34df6667c16123c1b761316f2ee46e2f1fcbb3bf52d9dfef7cf2106  execve_map.json
+d4676236d0fb04e31ea686dda05ead0711a606ae453f449d4f1365c99c15af7b  export.jsonl
+00e0940337849a373971ab2f2e8934dbed8d5130d9c225e3ea08fa6297c5e178  maps.txt
+1a27883942f873250ce0aa629b3a70614a8e00e34034509e7ce9d7babad3f8eb  probe.json
+a113b018f9b89df2a992e429d1a5b879d13f7b95d20ab923c98aac5ad92c3b8c  proc_list.json
+# sizes in bytes
+556202  execve_map.json
+2417366  export.jsonl
+3895  maps.txt
+1780  probe.json
+12704  proc_list.json
+
+== PROBE-WSL-1f-t0  (SHA256SUMS file: fe89b02bf9632fc61c280c20bdb762d308778976be5cf338af7aa49b84c35186)
+352878f49c663c71fcf4bf2f446ccef072ce687fcc027829b8959455ec5ac145  execve_map.json
+8fc9c200094beb2601e3a617ad8de64c65e2f95d5588a6d890e27aa5d26f4425  export.jsonl
+1987a5b8b98c2db109b32ba95265413b777d30c31107adf68f6348ab9c2c60da  maps.txt
+6851ca8d497acc60c8c7d1993c893541258b96a288ed6ca56e48111236208472  probe.json
+a02b39b2a79c16be92180c8e8989ec15b11a529100d00be870b9c542d05340a8  proc_list.json
+# sizes in bytes
+520270  execve_map.json
+890971  export.jsonl
+3925  maps.txt
+2355  probe.json
+13208  proc_list.json
+
+== PROBE-WSL-1f-t1  (SHA256SUMS file: e39e5d17b0ca11f90133c45ddb2fbd8cc9b8ecd7d66e4faae3dab4be3a5e5bac)
+f53464e4af70935e58abe55b0d07dee9bf72301948c66dc21b211c4d7e042d5e  execve_map.json
+d2aae8495e884dbcd8ebf96ce49093101dbfe56f5f0cee4df1703d23b41bcf2d  export.jsonl
+1987a5b8b98c2db109b32ba95265413b777d30c31107adf68f6348ab9c2c60da  maps.txt
+f686467cf736a7e894f00a95f459d04558eb9c9db8f338d0e5d088215a22ca75  probe.json
+8410b51c8553939cd46ac0c5f929a878549e5eb76819b8002823c3299b723587  proc_list.json
+# sizes in bytes
+534720  execve_map.json
+2458489  export.jsonl
+3925  maps.txt
+1792  probe.json
+12816  proc_list.json
+
+# Part B: final packages of the probe sessions (end-of-block export and metrics): SHA-256, size, name.
+# Equal to the hash written at run time (PROBE-*.package.sha256) where a record was present.
+0d5fd8effd3ef826341c857979aba86187d4e20ffcb729922c016bc7d60dc1bb  1710080  PROBE-PID1-1-final.package.tar
+78bb9a9c09906708de3fdff68ff1ac8ad87b20d5fda4acb73e970d0ee2666abd  2416640  PROBE-SHAM-1-final.package.tar
+67c5bc3c947dba6e63b2fa0104d921c9829412e9efe8e7ce84debae26b0f5dea  2129920  PROBE-WSL-1-final.package.tar
+06e649313b3effa207f3a1e2db079b9029b9a1a9948aa6be4702494c8d8336b4  1126400  PROBE-WSL-1b-final.package.tar
+d5065d29b62ab9b602f3094684caf7560de42f300c9be3fbb7f56e9a4ed80b08  2590720  PROBE-WSL-1c-final.package.tar
+6717038b4159b4d57fde981af6670de1ff952c2cbded7c59ca74a683ec39c592  2611200  PROBE-WSL-1d-final.package.tar
+7107c9a7fb0059c51c43c8da7461f4055f7edf81c73043be6ba5e2e22c702769  2641920  PROBE-WSL-1e-final.package.tar
+a1616717aba374e115853cdf3b3ba430dac496a090c96ca8af6f95c9d1e32a6c  2682880  PROBE-WSL-1f-final.package.tar

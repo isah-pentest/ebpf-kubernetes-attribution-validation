@@ -1,0 +1,21 @@
+label t0  uptime_s 515.31  table entries 72
+value starts with the key PID in 72 of 72 entries; start times 0.0..496.4 s after boot
+live processes 96; entries matched to a live process by start time (tolerance 0.25 s): 70 of 72
+  key minus distro PID over matched pairs: min -11, max 11, 8 distinct values
+newest table entry started 496.38 s after boot; live processes that started later: 26
+   distro PID  10830 containerd-shim  started   506.02 s
+   distro PID  10862 containerd-shim  started   506.02 s
+   distro PID  10898 containerd-shim  started   506.03 s
+   distro PID  10907 containerd-shim  started   506.03 s
+   distro PID  10950 pause            started   506.04 s
+   distro PID  10957 pause            started   506.05 s
+   distro PID  10964 pause            started   506.05 s
+   distro PID  10971 pause            started   506.05 s
+   distro PID  11024 tetragon-operat  started   506.11 s
+   distro PID  11123 local-path-prov  started   506.38 s
+   distro PID  11172 coredns          started   506.43 s
+   distro PID  11180 coredns          started   506.43 s
+canary: started 515.43 s after boot; later than the newest table entry by 19.05 s; matched=False
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):23/23  [10,20):18/18  [470,480):1/1  [480,490):19/19  [490,500):9/9  [500,510):12/0  [510,520):11/0  [540,550):3/0
+export: 303 exec records from the kernel programs, first at about 499.6 s after boot, last 546.3 s

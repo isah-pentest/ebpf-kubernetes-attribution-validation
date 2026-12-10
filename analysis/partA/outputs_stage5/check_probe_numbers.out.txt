@@ -1,0 +1,28 @@
+OK    WSL2 dumps read                                                  got 6
+OK    WSL2 table entries (min, max)                                    got (72, 77)
+OK    WSL2 entries that are not startup-scan PIDs per dump (min, max)  got (0, 4)
+OK    WSL2 startup-scan PIDs that are keys, all dumps                  got True
+OK    WSL2 distinct kernel-recorded PIDs (min, max)                    got (281, 906)
+OK    WSL2 kernel-recorded PIDs that are keys (sum)                    got 0
+OK    WSL2 parent PIDs with kernel time 0 (min, max)                   got (78, 227)
+OK    WSL2 time-0 parent PIDs that are keys (sum)                      got 0
+OK    PID+1 table entries (t0, t1)                                     got (31, 36)
+OK    PID+1 startup-scan PIDs (t0, t1)                                 got (30, 30)
+OK    PID+1 non-scan entries (t0, t1)                                  got (1, 6)
+OK    PID+1 distinct kernel-recorded PIDs (t0, t1)                     got (244, 482)
+OK    PID+1 kernel-recorded PIDs that are keys (t0, t1)                got (0, 0)
+OK    PID+1 probe process (canary) is a key (t0, t1)                   got (False, False)
+OK    PID+1 distinct time-0 parent PIDs (t0, t1)                       got (58, 85)
+OK    PID+1 time-0 parent PIDs that are keys (t0, t1)                  got (0, 0)
+OK    sham table entries (t0, t1)                                      got (228, 228)
+OK    sham probe process (canary) is a key (t0, t1)                    got (True, True)
+OK    sham distinct time-0 parent PIDs (t0, t1)                        got (0, 0)
+OK    sham kernel-recorded PIDs that are keys (t0, t1)                 got (17, 24)
+OK    PID+1 kernel-recorded processes alive at the dump (t0, t1)       got (23, 24)
+OK    PID+1 of these, keys (t0, t1)                                    got (0, 0)
+OK    sham kernel-recorded processes alive at the dump (t0, t1)        got (17, 24)
+OK    sham of these, keys (t0, t1)                                     got (17, 24)
+OK    PID+1 extra-entry listing: blocks (t0, t1)                       got 2
+OK    PID+1 extra entries listed (t0, t1)                              got (1, 6)
+OK    PID+1 each extra entry is a live host PID                        got True
+27 of 27 lines OK

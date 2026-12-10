@@ -1,0 +1,8 @@
+PROBE-PID1-1-t0: kernel-recorded PIDs 244; alive at the dump 23; of these keys 0, not keys 23
+   alive and not keys, by program: {'containerd-shim-runc-v2': 6, 'pause': 6, 'trigger': 3, 'sleep': 2, 'coredns': 2, 'tetragon-operator': 1, 'local-path-provisioner': 1, 'sudo': 1}
+PROBE-PID1-1-t1: kernel-recorded PIDs 482; alive at the dump 24; of these keys 0, not keys 24
+   alive and not keys, by program: {'containerd-shim-runc-v2': 6, 'pause': 6, 'sleep': 3, 'trigger': 3, 'coredns': 2, 'tetragon-operator': 1, 'local-path-provisioner': 1, 'sudo': 1}
+PROBE-SHAM-1-t0: kernel-recorded PIDs 183; alive at the dump 17; of these keys 17, not keys 0
+   alive and not keys, by program: {}
+PROBE-SHAM-1-t1: kernel-recorded PIDs 347; alive at the dump 24; of these keys 24, not keys 0
+   alive and not keys, by program: {}

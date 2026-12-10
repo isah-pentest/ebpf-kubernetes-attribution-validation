@@ -1,0 +1,4 @@
+label t0 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 57.19 proc entries 91 ns_last_pid 4597
+keys: 73 entries, PID 0..3704; highest five [3382, 3489, 3496, 3603, 3704]
+canary: distro PID 4609, kernel PID 4873, in keys: kernel=False distro=False
+KEY CHECK FAILED: the canary's kernel PID is not a key, so the keys cannot be read as PIDs here; report the dump as unread and draw no conclusion.

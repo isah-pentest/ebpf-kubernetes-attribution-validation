@@ -1,0 +1,7 @@
+event_type,parent_binary,relation,field,n
+api_exec,containerd-shim-runc-v2,parent_no_pod,field,2215
+api_exec,containerd-shim-runc-v2,parent_no_pod,no_field,746
+api_exec,runc,parent_no_pod,field,65
+api_exec,runc,parent_no_pod,no_field,574
+in_pod_child,trigger,same_container,field,2280
+in_pod_child,trigger,same_container,no_field,1320

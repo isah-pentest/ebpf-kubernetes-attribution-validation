@@ -1,0 +1,133 @@
+{
+ "checks": [
+  {
+   "check": "runtime containerd (outside the node) present, exactly one",
+   "pass": true
+  },
+  {
+   "check": "containerd depth == 0",
+   "pass": true
+  },
+  {
+   "check": "containerd mount ns != host",
+   "pass": true
+  },
+  {
+   "check": "dockerd (exactly one) shares containerd's PID and mount namespaces",
+   "pass": true
+  },
+  {
+   "check": "node init depth == containerd depth + 1",
+   "pass": true
+  },
+  {
+   "check": "tetragon depth == node depth + 1 (agent pod)",
+   "pass": true
+  },
+  {
+   "check": "every trigger depth == node depth + 1",
+   "pass": true
+  },
+  {
+   "check": "node, tetragon and >= 3 triggers found",
+   "pass": true
+  }
+ ],
+ "expect": "sham",
+ "host_mnt_ns": "mnt:[4026531832]",
+ "processes": {
+  "containerd": [
+   {
+    "depth": 0,
+    "mnt_ns": "mnt:[4026532190]",
+    "nspid": [
+     10103
+    ],
+    "pid": 10103,
+    "pid_ns": "pid:[4026531836]"
+   },
+   {
+    "depth": 1,
+    "mnt_ns": "mnt:[4026532194]",
+    "nspid": [
+     10968,
+     138
+    ],
+    "pid": 10968,
+    "pid_ns": "pid:[4026532205]"
+   }
+  ],
+  "dockerd": [
+   {
+    "depth": 0,
+    "mnt_ns": "mnt:[4026532190]",
+    "nspid": [
+     10134
+    ],
+    "pid": 10134,
+    "pid_ns": "pid:[4026531836]"
+   }
+  ],
+  "node_init": [
+   {
+    "depth": 1,
+    "mnt_ns": "mnt:[4026532194]",
+    "nspid": [
+     10746,
+     1
+    ],
+    "pid": 10746,
+    "pid_ns": "pid:[4026532205]"
+   }
+  ],
+  "tetragon": [
+   {
+    "depth": 2,
+    "mnt_ns": "mnt:[4026532309]",
+    "nspid": [
+     12953,
+     1438,
+     1
+    ],
+    "pid": 12953,
+    "pid_ns": "pid:[4026532310]"
+   }
+  ],
+  "trigger": [
+   {
+    "depth": 2,
+    "mnt_ns": "mnt:[4026532696]",
+    "nspid": [
+     13736,
+     2200,
+     1
+    ],
+    "pid": 13736,
+    "pid_ns": "pid:[4026532697]"
+   },
+   {
+    "depth": 2,
+    "mnt_ns": "mnt:[4026532699]",
+    "nspid": [
+     13744,
+     2208,
+     1
+    ],
+    "pid": 13744,
+    "pid_ns": "pid:[4026532700]"
+   },
+   {
+    "depth": 2,
+    "mnt_ns": "mnt:[4026532702]",
+    "nspid": [
+     13799,
+     2263,
+     1
+    ],
+    "pid": 13799,
+    "pid_ns": "pid:[4026532703]"
+   }
+  ]
+ },
+ "vantage_pid_ns": "pid:[4026531836]"
+}

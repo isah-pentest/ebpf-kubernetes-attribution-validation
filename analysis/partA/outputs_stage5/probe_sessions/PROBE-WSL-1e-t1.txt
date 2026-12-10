@@ -1,0 +1,8 @@
+label t1 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 167.87 proc entries 92 ns_last_pid 6091
+keys: 77 entries, PID 0..4567; highest five [3498, 3505, 3611, 3714, 4567]
+records: startup scan 73 distinct PIDs, 73 are keys; kernel programs 891 distinct PIDs, 0 are keys
+canary (new process): distro PID 6103, sensor PID 6372, in keys: False
+containerd: distro PID 282 (NSpid [282]) in keys: True; kernel PID 1503 in keys: True
+containerd: distro PID 1702 (NSpid [1702, 135]) in keys: True; kernel PID 1503 in keys: True
+ktime0_parents: 226 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []

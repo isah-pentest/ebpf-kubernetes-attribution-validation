@@ -1,0 +1,24 @@
+[probe PROBE-PID1-1] start 2026-12-09T23:52:26Z uptime_s=20776.97
+drop-in: pid1
+containerd pid 3591  NSpid:	3591	1  pid:[4026532191] mnt:[4026532190]
+dockerd    pid 3621  NSpid:	3621	23  pid:[4026532191] mnt:[4026532190]
+host                                   pid:[4026531836] mnt:[4026531832]
+cgroup driver: cgroupfs
+active active 
+pre-canary started: PID 3956, tag 601.612973 (bash -c read -r _ < "$0"; exec /bin/sleep "$1" /tmp/pre_cana)
+[PROBE-PID1-1] block start 2026-12-09T23:52:30Z
+[PROBE-PID1-1] in-node IDs: sha256:189763672677480d714c762aeb693e129d186597e7d84319c66615c1725ec297 sha256:27f4a951a32a7882f724c814bc8d37c9fecf1f9d5ba4d3635ea6900ade76e4af sha256:7949ffda3d942495cf152ace94ad55e1f332975896fc221199be7d78b7011a9b 
+[PROBE-PID1-1] cluster ready 2026-12-09T23:53:06Z
+probe written to probe_staging_hv_pid1/PROBE-PID1-1-t0 | execve_map: {'id': 59, 'type': 'hash', 'key_size': None, 'bytes_key': 4, 'value_size': None, 'bytes_value': 904, 'max_entries': 32768, 'btf_id': 150}
+{"attempt_id": "E2-S1-PID1-W", "state": "completed", "time_utc": "2026-12-09T23:54:58.389819Z", "package_sha256": "9fc546636d1a70ee8fd62dc2e6fa6b6f0e5c92cfd98b85d1b665d711c8947b2e"}
+probe written to probe_staging_hv_pid1/PROBE-PID1-1-t1 | execve_map: {'id': 59, 'type': 'hash', 'key_size': None, 'bytes_key': 4, 'value_size': None, 'bytes_value': 904, 'max_entries': 32768, 'btf_id': 150}
+Q7 chain check: PASS (vantage pid:[4026531836])
+[PROBE-PID1-1] final export collected 2026-12-09T23:55:44Z
+0 (tetragon restarts)
+[PROBE-PID1-1] block end 2026-12-09T23:55:44Z
+[probe PROBE-PID1-1] end 2026-12-09T23:55:44Z
+pre-canary stopped
+drop-in: none
+cgroup driver: systemd
+active active 
+[probe PROBE-PID1-1] wrapper restored 2026-12-09T23:57:18Z

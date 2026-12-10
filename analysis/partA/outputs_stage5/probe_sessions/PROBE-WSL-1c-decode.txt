@@ -1,0 +1,18 @@
+== t0
+label t0 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 76.18 proc entries 92 ns_last_pid 4787
+keys: 73 entries, PID 0..3905; highest five [3589, 3671, 3700, 3799, 3905]
+records: startup scan 72 distinct PIDs, 72 are keys; kernel programs 281 distinct PIDs, 0 are keys
+canary (new process): distro PID 4799, sensor PID 5061, in keys: False
+containerd: distro PID 218 (NSpid [218]) in keys: True; kernel PID 1661 in keys: True
+containerd: distro PID 1874 (NSpid [1874, 135]) in keys: True; kernel PID 1661 in keys: True
+ktime0_parents: 78 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []
+== t1
+label t1 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 188.74 proc entries 91 ns_last_pid 6283
+keys: 74 entries, PID 0..3905; highest five [3589, 3671, 3700, 3799, 3905]
+records: startup scan 72 distinct PIDs, 72 are keys; kernel programs 872 distinct PIDs, 0 are keys
+canary (new process): distro PID 6295, sensor PID 6563, in keys: False
+containerd: distro PID 218 (NSpid [218]) in keys: True; kernel PID 1661 in keys: True
+containerd: distro PID 1874 (NSpid [1874, 135]) in keys: True; kernel PID 1661 in keys: True
+ktime0_parents: 220 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []

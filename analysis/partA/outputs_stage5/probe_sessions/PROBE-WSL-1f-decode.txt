@@ -1,0 +1,25 @@
+== t0
+label t0 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 515.31 proc entries 92 ns_last_pid 11535
+keys: 72 entries, PID 0..10640; highest five [10307, 10309, 10412, 10455, 10640]
+records: startup scan 72 distinct PIDs, 72 are keys; kernel programs 303 distinct PIDs, 0 are keys
+canary (new process): distro PID 11547, sensor PID 11860, in keys: False
+pre-canary (existed before the sensor; replaced its program during the probe): distro PID 7731; startup-scan record PID 7731; kernel record PID 8003
+  distro PID 7731: is a key: True; time field of its entry 472.83 s after boot
+  scan-record PID 7731: is a key: True; time field of its entry 472.83 s after boot
+  kernel-record PID 8003: is a key: False
+  scan-record PID minus distro PID: 0
+  kernel-record PID minus distro PID: 272
+  the task started 472.83 s after boot; kernel exec record at 515.60 s
+containerd: distro PID 282 (NSpid [282]) in keys: True; kernel PID 8419 in keys: True
+containerd: distro PID 8619 (NSpid [8619, 135]) in keys: True; kernel PID 8419 in keys: True
+ktime0_parents: 83 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []
+== t1
+label t1 kernel 6.18.58.1-microsoft-standard-WSL2 uptime_s 628.18 proc entries 92 ns_last_pid 13017
+keys: 74 entries, PID 0..10640; highest five [10307, 10309, 10412, 10455, 10640]
+records: startup scan 72 distinct PIDs, 72 are keys; kernel programs 906 distinct PIDs, 0 are keys
+canary (new process): distro PID 13029, sensor PID 13348, in keys: False
+containerd: distro PID 282 (NSpid [282]) in keys: True; kernel PID 8419 in keys: True
+containerd: distro PID 8619 (NSpid [8619, 135]) in keys: True; kernel PID 8419 in keys: True
+ktime0_parents: 227 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []

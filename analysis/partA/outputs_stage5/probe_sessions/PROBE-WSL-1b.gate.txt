@@ -1,0 +1,16 @@
+[gate WSL] 2026-12-09T22:46:41Z
+PASS kernel 6.18.58.1-microsoft-standard-WSL2
+FAIL package list 09894e9d0fc9… (now 02bdf2358648…)
+PASS harness files equal the freeze
+PASS plans equal the freeze
+PASS build files equal the freeze
+PASS kind and kubectl binaries
+PASS runtime held (docker.io containerd runc)
+PASS automatic apt updates off
+PASS node image 1aac8018…
+PASS no kind cluster
+PASS every attempt in staging is sealed
+     chrony: 00000000 () offset 0.000010957 s
+PASS chrony leap status Normal
+PASS chrony offset <= 1 ms
+[gate WSL] STOP: the session does not start

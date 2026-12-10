@@ -1,0 +1,43 @@
+== t0
+label t0 kernel 7.0.0-38-generic uptime_s 20816.53 proc entries 229 ns_last_pid 7330
+keys: 31 entries, PID 0..3621; highest five [1701, 1802, 1849, 2035, 3621]
+records: startup scan 30 distinct PIDs, 30 are keys; kernel programs 244 distinct PIDs, 0 are keys
+canary (new process): distro PID 7342, sensor PID 7342, in keys: False
+pre-canary (existed before the sensor; replaced its program during the probe): distro PID 3956; startup-scan record PID None; kernel record PID 3956
+  distro PID 3956: is a key: False
+  scan-record PID: no such record
+  kernel-record PID 3956: is a key: False
+  kernel-record PID minus distro PID: 0
+  the task started 20780.74 s after boot; kernel exec record at 20816.80 s
+containerd: distro PID 3591 (NSpid [3591, 1]) in keys: False; kernel PID 347 in keys: True
+containerd: distro PID 4452 (NSpid [4452, 524, 138]) in keys: False; kernel PID 347 in keys: True
+ktime0_parents: 58 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []
+label t0  uptime_s 20816.53  table entries 31
+value starts with the key PID in 31 of 31 entries; start times 0.0..20818.7 s after boot
+live processes 229; entries matched to a live process by start time (tolerance 0.25 s): 30 of 31
+  key minus distro PID over matched pairs: min -4415, max -1, 16 distinct values
+newest table entry started 20818.66 s after boot; live processes that started later: 1
+   distro PID   7501 sleep            started 20826.98 s
+canary: started 20816.65 s after boot; later than the newest table entry by -2.01 s; matched=False
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):126/1  [2400,2410):1/0  [9450,9460):1/0  [12100,12110):1/0  [13500,13510):1/0  [14670,14680):1/0  [15030,15040):1/0  [17100,17110):1/0  [17780,17790):1/0  [18680,18690):1/0  [18940,18950):1/0  [19230,19240):1/0  [19420,19430):3/0  [19440,19450):1/0  [19450,19460):3/0  [19460,19470):2/0  [19760,19770):1/0  [19770,19780):1/0  [20210,20220):1/0  [20260,20270):2/0  [20390,20400):1/0  [20540,20550):1/0  [20560,20570):2/0  [20590,20600):1/0  [20630,20640):1/0  [20700,20710):2/0  [20740,20750):1/0  [20770,20780):8/2  [20780,20790):25/18  [20790,20800):12/9  [20800,20810):12/0  [20810,20820):11/0  [20820,20830):1/0
+export: 244 exec records from the kernel programs, first at about 20806.6 s after boot, last 20847.3 s
+== t1
+label t1 kernel 7.0.0-38-generic uptime_s 20928.71 proc entries 229 ns_last_pid 8494
+keys: 36 entries, PID 0..8896; highest five [4287, 7973, 8294, 8658, 8896]
+records: startup scan 30 distinct PIDs, 30 are keys; kernel programs 482 distinct PIDs, 0 are keys
+canary (new process): distro PID 8506, sensor PID 8506, in keys: False
+containerd: distro PID 3591 (NSpid [3591, 1]) in keys: False; kernel PID 347 in keys: True
+containerd: distro PID 4452 (NSpid [4452, 524, 138]) in keys: False; kernel PID 347 in keys: True
+ktime0_parents: 85 distinct parent PIDs, 0 are keys
+  parents of time 0 present in the table: []
+label t1  uptime_s 20928.71  table entries 36
+value starts with the key PID in 36 of 36 entries; start times 0.0..20956.6 s after boot
+live processes 231; entries matched to a live process by start time (tolerance 0.25 s): 35 of 36
+  key minus distro PID over matched pairs: min -4415, max 0, 18 distinct values
+newest table entry started 20956.57 s after boot; live processes that started later: 0
+canary: started 20928.72 s after boot; later than the newest table entry by -27.85 s; matched=False
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):126/1  [2400,2410):1/0  [9450,9460):1/0  [12100,12110):1/0  [13500,13510):1/0  [14670,14680):1/0  [15030,15040):1/0  [17100,17110):1/0  [17780,17790):1/0  [18680,18690):1/0  [18940,18950):1/0  [19230,19240):1/0  [19420,19430):3/0  [19440,19450):1/0  [19450,19460):3/0  [19460,19470):2/0  [19760,19770):1/0  [19770,19780):1/0  [20210,20220):1/0  [20390,20400):1/0  [20540,20550):1/0  [20560,20570):2/0  [20590,20600):1/0  [20630,20640):1/0  [20700,20710):2/0  [20740,20750):1/0  [20770,20780):8/2  [20780,20790):25/18  [20790,20800):12/9  [20800,20810):12/0  [20810,20820):7/0  [20840,20850):1/1  [20860,20870):1/1  [20920,20930):5/1  [20930,20940):1/1  [20950,20960):1/1
+export: 482 exec records from the kernel programs, first at about 20806.8 s after boot, last 20959.6 s

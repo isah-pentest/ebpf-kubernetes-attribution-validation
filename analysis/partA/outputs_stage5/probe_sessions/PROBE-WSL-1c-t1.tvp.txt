@@ -1,0 +1,13 @@
+label t1  uptime_s 188.74  table entries 74
+value starts with the key PID in 74 of 74 entries; start times 0.0..147.1 s after boot
+live processes 92; entries matched to a live process by start time (tolerance 0.25 s): 69 of 74
+  key minus distro PID over matched pairs: min -29, max 44, 18 distinct values
+newest table entry started 147.07 s after boot; live processes that started later: 4
+   distro PID   6280 sudo             started   188.71 s
+   distro PID   6282 sudo             started   188.72 s
+   distro PID   6283 python3          started   188.72 s
+   distro PID   6295 sleep            started   188.75 s
+canary: started 188.75 s after boot; later than the newest table entry by 41.68 s; matched=False
+start-time windows (live processes / of which matched to a table entry):
+  [0,10):23/23  [10,20):18/18  [40,50):17/17  [50,60):2/2  [60,70):9/9  [70,80):19/0  [180,190):4/0
+export: 872 exec records from the kernel programs, first at about 64.7 s after boot, last 217.9 s
