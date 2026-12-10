@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the article (preferred citation) and this archived version."
 title: "Ground-Truth Validation of eBPF Process Attribution to Kubernetes Containers Across Hosting Environments (code, protocol and analysis)"
 type: software
-version: "1.1.1"
-doi: 10.5281/zenodo.24960622
+version: "1.2.0"
+doi: 10.5281/zenodo.25029264
 license: MIT
 repository-code: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
 url: "https://github.com/isah-pentest/ebpf-kubernetes-attribution-validation"
@@ -16,6 +16,14 @@ authors:
     given-names: Narasimha K.
     affiliation: Sam Houston State University
     orcid: "https://orcid.org/0000-0002-4877-158X"
+  - family-names: Varol
+    given-names: Cihan
+    affiliation: Sam Houston State University
+    orcid: "https://orcid.org/0000-0002-4940-6808"
+  - family-names: Rasheed
+    given-names: Amar
+    affiliation: Sam Houston State University
+    orcid: "https://orcid.org/0000-0002-1929-9124"
 keywords:
   - digital forensics
   - eBPF
@@ -35,6 +43,10 @@ preferred-citation:
       given-names: Isah
     - family-names: Shashidhar
       given-names: Narasimha K.
+    - family-names: Varol
+      given-names: Cihan
+    - family-names: Rasheed
+      given-names: Amar
 references:
   - type: data
     title: "Ground-Truth Evidence for eBPF Process Attribution in Kubernetes across Hosting Environments (Release Packages, v1.0.1)"
