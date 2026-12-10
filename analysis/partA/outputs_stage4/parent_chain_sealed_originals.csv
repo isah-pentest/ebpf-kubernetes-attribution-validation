@@ -1,0 +1,534 @@
+block,block_type,run_kind,witness_parent,level,status,binary,flags,exec_id_ktime,level1_identifier_match,pid_namespace,count
+E1-R1-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R1-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,66
+E1-R1-HV,HV,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,3
+E1-R1-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,71
+E1-R1-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R1-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,66
+E1-R1-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,74
+E1-R1-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,74
+E1-R1-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,66
+E1-R1-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R1-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,116
+E1-R1-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,4
+E1-R1-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R1-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R1-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,116
+E1-R1-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,124
+E1-R1-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,124
+E1-R1-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,116
+E1-R1-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R1-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R1-NAT,NAT,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R1-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R1-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R1-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R1-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R1-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R1-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R1-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R1-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,119
+E1-R1-NAT,NAT,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R1-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R1-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R1-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,119
+E1-R1-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,121
+E1-R1-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,121
+E1-R1-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,119
+E1-R1-WSL,WSL,other,with_parent,0,witness,,,,,,140
+E1-R1-WSL,WSL,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,60
+E1-R1-WSL,WSL,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,10
+E1-R1-WSL,WSL,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R1-WSL,WSL,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R1-WSL,WSL,other,with_parent,3,no_record,,,,,,60
+E1-R1-WSL,WSL,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,80
+E1-R1-WSL,WSL,other,with_parent,4,no_record,,,,,,80
+E1-R1-WSL,WSL,scored,with_parent,0,witness,,,,,,240
+E1-R1-WSL,WSL,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,102
+E1-R1-WSL,WSL,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,18
+E1-R1-WSL,WSL,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R1-WSL,WSL,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R1-WSL,WSL,scored,with_parent,3,no_record,,,,,,102
+E1-R1-WSL,WSL,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,138
+E1-R1-WSL,WSL,scored,with_parent,4,no_record,,,,,,138
+E1-R2-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R2-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,66
+E1-R2-HV,HV,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,4
+E1-R2-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R2-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R2-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,66
+E1-R2-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,74
+E1-R2-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,74
+E1-R2-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,66
+E1-R2-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R2-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,116
+E1-R2-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,4
+E1-R2-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R2-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R2-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,116
+E1-R2-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,124
+E1-R2-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,124
+E1-R2-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,116
+E1-R2-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R2-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R2-NAT,NAT,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R2-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R2-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R2-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R2-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R2-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R2-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R2-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R2-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,120
+E1-R2-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R2-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R2-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,120
+E1-R2-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,120
+E1-R2-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,120
+E1-R2-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,120
+E1-R2-WSL,WSL,other,without_parent,0,witness,,,,,,140
+E1-R2-WSL,WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,23
+E1-R2-WSL,WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,47
+E1-R2-WSL,WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,70
+E1-R2-WSL,WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,140
+E1-R2-WSL,WSL,other,without_parent,3,no_record,,,,,,23
+E1-R2-WSL,WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,117
+E1-R2-WSL,WSL,other,without_parent,4,no_record,,,,,,117
+E1-R2-WSL,WSL,scored,without_parent,0,witness,,,,,,240
+E1-R2-WSL,WSL,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,29
+E1-R2-WSL,WSL,scored,without_parent,1,record,runc,execve,ktime>0,other,?,91
+E1-R2-WSL,WSL,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E1-R2-WSL,WSL,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E1-R2-WSL,WSL,scored,without_parent,3,no_record,,,,,,29
+E1-R2-WSL,WSL,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,211
+E1-R2-WSL,WSL,scored,without_parent,4,no_record,,,,,,211
+E1-R3-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R3-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,68
+E1-R3-HV,HV,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,2
+E1-R3-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R3-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R3-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,68
+E1-R3-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,72
+E1-R3-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,72
+E1-R3-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,68
+E1-R3-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R3-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,119
+E1-R3-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R3-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R3-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R3-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,119
+E1-R3-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,121
+E1-R3-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,121
+E1-R3-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,119
+E1-R3-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R3-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R3-NAT,NAT,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R3-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R3-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R3-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R3-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R3-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R3-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R3-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R3-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,117
+E1-R3-NAT,NAT,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,3
+E1-R3-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R3-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R3-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,117
+E1-R3-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,123
+E1-R3-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,123
+E1-R3-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,117
+E1-R3-WSL,WSL,other,without_parent,0,witness,,,,,,140
+E1-R3-WSL,WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,23
+E1-R3-WSL,WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,46
+E1-R3-WSL,WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,71
+E1-R3-WSL,WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,140
+E1-R3-WSL,WSL,other,without_parent,3,no_record,,,,,,23
+E1-R3-WSL,WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,117
+E1-R3-WSL,WSL,other,without_parent,4,no_record,,,,,,117
+E1-R3-WSL,WSL,scored,without_parent,0,witness,,,,,,240
+E1-R3-WSL,WSL,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,30
+E1-R3-WSL,WSL,scored,without_parent,1,record,runc,execve,ktime>0,other,?,90
+E1-R3-WSL,WSL,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E1-R3-WSL,WSL,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E1-R3-WSL,WSL,scored,without_parent,3,no_record,,,,,,30
+E1-R3-WSL,WSL,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,210
+E1-R3-WSL,WSL,scored,without_parent,4,no_record,,,,,,210
+E1-R4-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R4-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,71
+E1-R4-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,69
+E1-R4-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R4-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,71
+E1-R4-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,69
+E1-R4-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,69
+E1-R4-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,71
+E1-R4-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R4-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,117
+E1-R4-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,3
+E1-R4-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R4-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R4-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,117
+E1-R4-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,123
+E1-R4-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,123
+E1-R4-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,117
+E1-R4-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R4-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R4-NAT,NAT,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R4-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R4-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R4-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R4-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R4-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R4-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R4-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R4-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,120
+E1-R4-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R4-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R4-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,120
+E1-R4-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,120
+E1-R4-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,120
+E1-R4-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,120
+E1-R4-WSL,WSL,other,without_parent,0,witness,,,,,,140
+E1-R4-WSL,WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,18
+E1-R4-WSL,WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,53
+E1-R4-WSL,WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,69
+E1-R4-WSL,WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,140
+E1-R4-WSL,WSL,other,without_parent,3,no_record,,,,,,18
+E1-R4-WSL,WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,122
+E1-R4-WSL,WSL,other,without_parent,4,no_record,,,,,,122
+E1-R4-WSL,WSL,scored,without_parent,0,witness,,,,,,240
+E1-R4-WSL,WSL,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,38
+E1-R4-WSL,WSL,scored,without_parent,1,record,runc,execve,ktime>0,other,?,82
+E1-R4-WSL,WSL,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E1-R4-WSL,WSL,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E1-R4-WSL,WSL,scored,without_parent,3,no_record,,,,,,38
+E1-R4-WSL,WSL,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,202
+E1-R4-WSL,WSL,scored,without_parent,4,no_record,,,,,,202
+E1-R5-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R5-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R5-HV,HV,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R5-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R5-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R5-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R5-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R5-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R5-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R5-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R5-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,119
+E1-R5-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R5-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R5-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R5-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,119
+E1-R5-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,121
+E1-R5-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,121
+E1-R5-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,119
+E1-R5-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R5-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,70
+E1-R5-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R5-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R5-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,70
+E1-R5-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,70
+E1-R5-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,70
+E1-R5-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,70
+E1-R5-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R5-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,118
+E1-R5-NAT,NAT,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,2
+E1-R5-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R5-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R5-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,118
+E1-R5-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,122
+E1-R5-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,122
+E1-R5-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,118
+E1-R5-WSL,WSL,other,without_parent,0,witness,,,,,,140
+E1-R5-WSL,WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,22
+E1-R5-WSL,WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,47
+E1-R5-WSL,WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,71
+E1-R5-WSL,WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,140
+E1-R5-WSL,WSL,other,without_parent,3,no_record,,,,,,22
+E1-R5-WSL,WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,118
+E1-R5-WSL,WSL,other,without_parent,4,no_record,,,,,,118
+E1-R5-WSL,WSL,scored,without_parent,0,witness,,,,,,240
+E1-R5-WSL,WSL,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,37
+E1-R5-WSL,WSL,scored,without_parent,1,record,runc,execve,ktime>0,other,?,83
+E1-R5-WSL,WSL,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E1-R5-WSL,WSL,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E1-R5-WSL,WSL,scored,without_parent,3,no_record,,,,,,37
+E1-R5-WSL,WSL,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,203
+E1-R5-WSL,WSL,scored,without_parent,4,no_record,,,,,,203
+E1-R6-HV,HV,other,with_parent,0,witness,,,,,,140
+E1-R6-HV,HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,70
+E1-R6-HV,HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E1-R6-HV,HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R6-HV,HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,70
+E1-R6-HV,HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,70
+E1-R6-HV,HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,70
+E1-R6-HV,HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,70
+E1-R6-HV,HV,scored,with_parent,0,witness,,,,,,240
+E1-R6-HV,HV,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,119
+E1-R6-HV,HV,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E1-R6-HV,HV,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R6-HV,HV,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R6-HV,HV,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,119
+E1-R6-HV,HV,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,121
+E1-R6-HV,HV,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,121
+E1-R6-HV,HV,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,119
+E1-R6-NAT,NAT,other,with_parent,0,witness,,,,,,140
+E1-R6-NAT,NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E1-R6-NAT,NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,71
+E1-R6-NAT,NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,140
+E1-R6-NAT,NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,69
+E1-R6-NAT,NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,71
+E1-R6-NAT,NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,71
+E1-R6-NAT,NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,69
+E1-R6-NAT,NAT,scored,with_parent,0,witness,,,,,,240
+E1-R6-NAT,NAT,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,120
+E1-R6-NAT,NAT,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E1-R6-NAT,NAT,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E1-R6-NAT,NAT,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,120
+E1-R6-NAT,NAT,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,120
+E1-R6-NAT,NAT,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,120
+E1-R6-NAT,NAT,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,120
+E1-R6-WSL,WSL,other,without_parent,0,witness,,,,,,140
+E1-R6-WSL,WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,24
+E1-R6-WSL,WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,46
+E1-R6-WSL,WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,70
+E1-R6-WSL,WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,140
+E1-R6-WSL,WSL,other,without_parent,3,no_record,,,,,,24
+E1-R6-WSL,WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,116
+E1-R6-WSL,WSL,other,without_parent,4,no_record,,,,,,116
+E1-R6-WSL,WSL,scored,without_parent,0,witness,,,,,,240
+E1-R6-WSL,WSL,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,33
+E1-R6-WSL,WSL,scored,without_parent,1,record,runc,execve,ktime>0,other,?,87
+E1-R6-WSL,WSL,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E1-R6-WSL,WSL,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E1-R6-WSL,WSL,scored,without_parent,3,no_record,,,,,,33
+E1-R6-WSL,WSL,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,207
+E1-R6-WSL,WSL,scored,without_parent,4,no_record,,,,,,207
+E2-S1-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S1-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,10
+E2-S1-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,1
+E2-S1-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,9
+E2-S1-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S1-PID1,PID1,other,without_parent,3,no_record,,,,,,10
+E2-S1-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,10
+E2-S1-PID1,PID1,other,without_parent,4,no_record,,,,,,10
+E2-S1-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S1-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,91
+E2-S1-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,29
+E2-S1-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S1-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S1-PID1,PID1,scored,without_parent,3,no_record,,,,,,91
+E2-S1-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,149
+E2-S1-PID1,PID1,scored,without_parent,4,no_record,,,,,,149
+E2-S1-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S1-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,9
+E2-S1-SHAM,SHAM,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,2
+E2-S1-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,9
+E2-S1-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S1-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,9
+E2-S1-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,11
+E2-S1-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,11
+E2-S1-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,9
+E2-S1-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S1-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,116
+E2-S1-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,4
+E2-S1-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S1-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S1-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,116
+E2-S1-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,124
+E2-S1-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,124
+E2-S1-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,116
+E2-S2-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S2-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,6
+E2-S2-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,3
+E2-S2-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,11
+E2-S2-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S2-PID1,PID1,other,without_parent,3,no_record,,,,,,6
+E2-S2-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,14
+E2-S2-PID1,PID1,other,without_parent,4,no_record,,,,,,14
+E2-S2-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S2-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,102
+E2-S2-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,18
+E2-S2-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S2-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S2-PID1,PID1,scored,without_parent,3,no_record,,,,,,102
+E2-S2-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,138
+E2-S2-PID1,PID1,scored,without_parent,4,no_record,,,,,,138
+E2-S2-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S2-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,11
+E2-S2-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,9
+E2-S2-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S2-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,11
+E2-S2-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,9
+E2-S2-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,9
+E2-S2-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,11
+E2-S2-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S2-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,115
+E2-S2-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,5
+E2-S2-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S2-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S2-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,115
+E2-S2-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,125
+E2-S2-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,125
+E2-S2-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,115
+E2-S3-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S3-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,9
+E2-S3-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,1
+E2-S3-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,10
+E2-S3-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S3-PID1,PID1,other,without_parent,3,no_record,,,,,,9
+E2-S3-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,11
+E2-S3-PID1,PID1,other,without_parent,4,no_record,,,,,,11
+E2-S3-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S3-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,98
+E2-S3-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,22
+E2-S3-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S3-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S3-PID1,PID1,scored,without_parent,3,no_record,,,,,,98
+E2-S3-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,142
+E2-S3-PID1,PID1,scored,without_parent,4,no_record,,,,,,142
+E2-S3-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S3-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,10
+E2-S3-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,10
+E2-S3-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S3-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,10
+E2-S3-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,10
+E2-S3-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,10
+E2-S3-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,10
+E2-S3-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S3-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,114
+E2-S3-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,6
+E2-S3-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S3-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S3-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,114
+E2-S3-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,126
+E2-S3-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,126
+E2-S3-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,114
+E2-S4-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S4-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,6
+E2-S4-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,3
+E2-S4-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,11
+E2-S4-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S4-PID1,PID1,other,without_parent,3,no_record,,,,,,6
+E2-S4-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,14
+E2-S4-PID1,PID1,other,without_parent,4,no_record,,,,,,14
+E2-S4-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S4-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,90
+E2-S4-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,30
+E2-S4-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S4-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S4-PID1,PID1,scored,without_parent,3,no_record,,,,,,90
+E2-S4-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,150
+E2-S4-PID1,PID1,scored,without_parent,4,no_record,,,,,,150
+E2-S4-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S4-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,10
+E2-S4-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,10
+E2-S4-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S4-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,10
+E2-S4-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,10
+E2-S4-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,10
+E2-S4-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,10
+E2-S4-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S4-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,115
+E2-S4-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,5
+E2-S4-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S4-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S4-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,115
+E2-S4-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,125
+E2-S4-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,125
+E2-S4-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,115
+E2-S5-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S5-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,7
+E2-S5-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,3
+E2-S5-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,10
+E2-S5-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S5-PID1,PID1,other,without_parent,3,no_record,,,,,,7
+E2-S5-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,13
+E2-S5-PID1,PID1,other,without_parent,4,no_record,,,,,,13
+E2-S5-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S5-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,101
+E2-S5-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,19
+E2-S5-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S5-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S5-PID1,PID1,scored,without_parent,3,no_record,,,,,,101
+E2-S5-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,139
+E2-S5-PID1,PID1,scored,without_parent,4,no_record,,,,,,139
+E2-S5-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S5-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,9
+E2-S5-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,11
+E2-S5-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S5-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,9
+E2-S5-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,11
+E2-S5-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,11
+E2-S5-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,9
+E2-S5-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S5-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,119
+E2-S5-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,1
+E2-S5-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S5-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S5-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,119
+E2-S5-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,121
+E2-S5-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,121
+E2-S5-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,119
+E2-S6-PID1,PID1,other,without_parent,0,witness,,,,,,20
+E2-S6-PID1,PID1,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,6
+E2-S6-PID1,PID1,other,without_parent,1,record,runc,execve,ktime>0,other,?,5
+E2-S6-PID1,PID1,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,9
+E2-S6-PID1,PID1,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,20
+E2-S6-PID1,PID1,other,without_parent,3,no_record,,,,,,6
+E2-S6-PID1,PID1,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,14
+E2-S6-PID1,PID1,other,without_parent,4,no_record,,,,,,14
+E2-S6-PID1,PID1,scored,without_parent,0,witness,,,,,,240
+E2-S6-PID1,PID1,scored,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,97
+E2-S6-PID1,PID1,scored,without_parent,1,record,runc,execve,ktime>0,other,?,23
+E2-S6-PID1,PID1,scored,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,120
+E2-S6-PID1,PID1,scored,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,240
+E2-S6-PID1,PID1,scored,without_parent,3,no_record,,,,,,97
+E2-S6-PID1,PID1,scored,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,143
+E2-S6-PID1,PID1,scored,without_parent,4,no_record,,,,,,143
+E2-S6-SHAM,SHAM,other,with_parent,0,witness,,,,,,20
+E2-S6-SHAM,SHAM,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,10
+E2-S6-SHAM,SHAM,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,10
+E2-S6-SHAM,SHAM,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,20
+E2-S6-SHAM,SHAM,other,with_parent,3,record,containerd,procFS,ktime>0,,?,10
+E2-S6-SHAM,SHAM,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,10
+E2-S6-SHAM,SHAM,other,with_parent,4,record,containerd,procFS,ktime>0,,?,10
+E2-S6-SHAM,SHAM,other,with_parent,4,record,systemd,procFS,ktime>0,,?,10
+E2-S6-SHAM,SHAM,scored,with_parent,0,witness,,,,,,240
+E2-S6-SHAM,SHAM,scored,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,114
+E2-S6-SHAM,SHAM,scored,with_parent,1,record,runc,execve clone,ktime>0,exact,?,6
+E2-S6-SHAM,SHAM,scored,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,120
+E2-S6-SHAM,SHAM,scored,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,240
+E2-S6-SHAM,SHAM,scored,with_parent,3,record,containerd,procFS,ktime>0,,?,114
+E2-S6-SHAM,SHAM,scored,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,126
+E2-S6-SHAM,SHAM,scored,with_parent,4,record,containerd,procFS,ktime>0,,?,126
+E2-S6-SHAM,SHAM,scored,with_parent,4,record,systemd,procFS,ktime>0,,?,114
+E3-LF-HV,LF-HV,other,with_parent,0,witness,,,,,,260
+E3-LF-HV,LF-HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E3-LF-HV,LF-HV,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,other,?,58
+E3-LF-HV,LF-HV,other,with_parent,1,record,runc,execve clone,ktime>0,exact,?,3
+E3-LF-HV,LF-HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,70
+E3-LF-HV,LF-HV,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,other,?,60
+E3-LF-HV,LF-HV,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,260
+E3-LF-HV,LF-HV,other,with_parent,3,record,containerd,procFS,ktime>0,,?,127
+E3-LF-HV,LF-HV,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,133
+E3-LF-HV,LF-HV,other,with_parent,4,record,containerd,procFS,ktime>0,,?,133
+E3-LF-HV,LF-HV,other,with_parent,4,record,systemd,procFS,ktime>0,,?,127
+E3-LF-NAT,LF-NAT,other,with_parent,0,witness,,,,,,260
+E3-LF-NAT,LF-NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,exact,?,69
+E3-LF-NAT,LF-NAT,other,with_parent,1,record,containerd-shim-runc-v2,execve clone,ktime>0,other,?,60
+E3-LF-NAT,LF-NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,exact,?,71
+E3-LF-NAT,LF-NAT,other,with_parent,1,record,trigger,execve rootcwd clone inInitTree,ktime>0,other,?,60
+E3-LF-NAT,LF-NAT,other,with_parent,2,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,260
+E3-LF-NAT,LF-NAT,other,with_parent,3,record,containerd,procFS,ktime>0,,?,129
+E3-LF-NAT,LF-NAT,other,with_parent,3,record,containerd-shim-runc-v2,execve clone,ktime>0,,?,131
+E3-LF-NAT,LF-NAT,other,with_parent,4,record,containerd,procFS,ktime>0,,?,131
+E3-LF-NAT,LF-NAT,other,with_parent,4,record,systemd,procFS,ktime>0,,?,129
+E3-LF-WSL,LF-WSL,other,without_parent,0,witness,,,,,,260
+E3-LF-WSL,LF-WSL,other,without_parent,1,record,containerd-shim-runc-v2,execve,ktime>0,other,?,40
+E3-LF-WSL,LF-WSL,other,without_parent,1,record,runc,execve,ktime>0,other,?,89
+E3-LF-WSL,LF-WSL,other,without_parent,1,record,trigger,execve rootcwd,ktime>0,other,?,131
+E3-LF-WSL,LF-WSL,other,without_parent,2,record,containerd-shim-runc-v2,execve,ktime>0,,?,260
+E3-LF-WSL,LF-WSL,other,without_parent,3,no_record,,,,,,40
+E3-LF-WSL,LF-WSL,other,without_parent,3,record,containerd-shim-runc-v2,execve,ktime>0,,?,220
+E3-LF-WSL,LF-WSL,other,without_parent,4,no_record,,,,,,220

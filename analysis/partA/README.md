@@ -8,6 +8,7 @@ These analyses were added after the key was opened and the reporting outputs wer
 | 1 | partA_stage1_analysis.py | coded dataset, results, key, schedule | outputs_stage1 (block-level bounds, holds by event type and location, WSL2 run fields) |
 | 2 | partA_stage2_packages.py | as stage 1, plus the release packages (Zenodo archive) | outputs_stage2 (parent identifier, event-cache counters) |
 | 3 | partA_stage3_mechanism.py | events, key, stage 2 block table, rendered sensor manifest (SHA-256 23cc72d1…a21e) | outputs_stage3 (holds and counters against 15 retries at 2 s) |
+| 4 | check_parent_ids.py, check_parent_chain.py, check_procfs_pids.py, inspect_discriminators.py | filtered copies (identifiers); sealed originals (identifiers, ancestry, PIDs, counters) | outputs_stage4 (parent identifier, ancestry-record, PID-range and counter tables) |
 
 - Every script checks its inputs against the study-record hashes and stops on any mismatch. Stages 1–3 also stop if they do not reproduce the numbers already reported in the manuscript.
 - `make_outputs_v3.py` is identical to `analysis/make_outputs.py`. It is included because the scripts import it under this name.
